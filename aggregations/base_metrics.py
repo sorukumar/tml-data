@@ -11,6 +11,7 @@ import pandas as pd
 import numpy as np
 import os
 import json
+from datetime import datetime, timezone
 from collections import defaultdict
 from .shared_utils import (
     is_grand_slam,
@@ -587,6 +588,30 @@ def generate_base_metrics(base_data_path="data/base/atp_matches_raw.parquet",
     h2h_df.to_parquet(h2h_path, compression='zstd', index=False)
     size_mb = os.path.getsize(h2h_path) / 1024 / 1024
     print(f"✓ Saved: {h2h_path} ({len(h2h_df):,} matchups, {size_mb:.1f} MB)")
+
+    # Write fresh base metadata alongside Parquet outputs
+    now_iso = datetime.now(timezone.utc).isoformat()
+    valid_dates = pd.to_numeric(df['tourney_date'], errors='coerce')
+    valid_dates = valid_dates[valid_dates >= 19680000]
+    date_min = int(valid_dates.min()) if not valid_dates.empty else int(df['tourney_date'].min())
+    date_max = int(valid_dates.max()) if not valid_dates.empty else int(df['tourney_date'].max())
+    metadata = {
+        'fetch_date': now_iso,
+        'updated_at': now_iso,
+        'total_matches': int(len(df)),
+        'total_players': int(len(player_metrics_df)),
+        'total_h2h_matchups': int(len(h2h_df)),
+        'grand_slam_matches': int(df_enriched['is_grand_slam'].sum()),
+        'date_range': f"{date_min} to {date_max}",
+        'columns': list(df.columns),
+        'shape': [int(df.shape[0]), int(df.shape[1])],
+        'format': 'parquet',
+        'compression': 'zstd',
+    }
+    metadata_path = os.path.join(output_dir, "metadata.json")
+    with open(metadata_path, 'w') as f:
+        json.dump(metadata, f, indent=2, default=str)
+    print(f"✓ Saved: {metadata_path}")
     
     # Print summary statistics
     print("\n" + "="*60)

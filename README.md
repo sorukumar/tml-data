@@ -1,7 +1,7 @@
 # TML-Data: Tennis Analytics Data Pipeline
 
-**Pre-aggregated tennis statistics (1968-2025) with base metrics architecture**  
-*Powers [TennisAnalytics](https://sorukumar.github.io/TennisAnalytics/) visualizations*
+**Pre-aggregated ATP tennis statistics (1968–2026) with a Parquet base-metrics warehouse & Match Charting Project integration**  
+*Powers [Tennis Analytics](https://sorukumar.github.io/tennis-analytics/) visualizations & [`sorukumar/tennis-mcp`](https://github.com/sorukumar/tennis-mcp)*
 
 [![Update Data](https://github.com/sorukumar/tml-data/actions/workflows/update_data.yml/badge.svg)](https://github.com/sorukumar/tml-data/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -10,32 +10,36 @@
 
 ## 🎯 What This Is
 
-Automated tennis data pipeline that fetches, processes, and aggregates ATP match data from the [TML-Database](https://github.com/Tennismylife/TML-Database). Generates analytics-ready datasets for visualizations, research, and applications.
+Automated tennis data pipeline that fetches, processes, and aggregates ATP match data from the [TML-Database](https://github.com/Tennismylife/TML-Database) and point-by-point statistics from Jeff Sackmann's [Match Charting Project](https://github.com/JeffSackmann/tennis_MatchChartingProject). Generates analytics-ready Parquet tables and Tier-3 JSON/CSV datasets for visualizations, research, and LLM MCP servers.
 
 **Key Features**:
-- 📊 **197,911 matches** (1968-2025) with 7,534 unique players
-- ⚡ **Base metrics layer** - Pre-calculated player/match statistics (7x faster)
-- 📦 **Parquet storage** - Compact, fast, portable intermediate files (~80% smaller)
+- 📊 **200,105 ATP matches** (1968–2026) across **7,622 unique players** and **113,744 H2H matchups**
+- 🎯 **7,663 charted matches** (475 players) from the Match Charting Project (`mcp_*.parquet`)
+- 🤖 **Zero-clone AI / MCP access** via standalone [`sorukumar/tennis-mcp`](https://github.com/sorukumar/tennis-mcp) (`uvx`) or direct DuckDB HTTPS queries
+- ⚡ **Base metrics layer** - Pre-calculated player/match statistics in zstd Parquet
 - 🔄 **Monthly updates** - Automated via GitHub Actions (1st of month)
-- 📈 **9 analysis modules** - NBI, GSDI, Greatness Race, Network Graphs, and more
-- 🌐 **Direct integration** - TennisAnalytics fetches via GitHub raw URLs
+- 📈 **9 analysis modules** - NBI, GSDI, Greatness Race, Young Guns, Network Graphs, and more
+- 🌐 **Direct integration** - [Tennis Analytics](https://sorukumar.github.io/tennis-analytics/) fetches via GitHub raw URLs
 
 ---
 
 ## 📊 Key Outputs
 
-### **Base Metrics Tables** (Parquet format)
+### **Base Metrics Tables** (`data/base/`, Parquet + zstd)
 | File | Description | Size |
 |------|-------------|------|
-| `atp_matches_raw.parquet` | Raw fetched data | ~15 MB |
-| `player_metrics.parquet` | 7,534 players × 52 career stats | ~1 MB |
-| `matches_enriched.parquet` | 197,911 matches with parsed scores | ~20 MB |
-| `head_to_head.parquet` | 112,435 H2H matchup records | ~5 MB |
+| `atp_matches_raw.parquet` | 200,105 raw ATP matches (50 columns) | ~5.5 MB |
+| `player_metrics.parquet` | 7,622 players × 58 career stats | ~0.3 MB |
+| `matches_enriched.parquet` | 200,105 matches × 75 cols with parsed scores | ~7.3 MB |
+| `head_to_head.parquet` | 113,744 H2H matchup records | ~0.7 MB |
+| `mcp_player_metrics.parquet` | 475 charted players × 30 shot/rally metrics | ~0.06 MB |
+| `mcp_matches_enriched.parquet` | 7,663 charted matches joined to TML | ~0.5 MB |
+| `mcp_player_crosswalk.parquet` | 1,003 MCP-to-TML player name mappings | ~0.02 MB |
 
 ### **Analysis Datasets** (JSON/CSV for visualizations)
-- **NBI** (Nailbiter Index) - 535 dramatic GS Finals/SF ranked by drama
-- **GSDI** (Grand Slam Dominance Index) - 227 most dominant GS campaigns
-- **gs-breakthrough** - 58 GS champions' breakthrough analysis
+- **NBI** (Nailbiter Index) - 687 dramatic GS Finals/SF ranked by drama
+- **GSDI** (Grand Slam Dominance Index) - 231 most dominant GS campaigns
+- **gs-breakthrough** - 59 GS champions' breakthrough analysis
 - **Network Graphs** - 7 player matchup networks with rich metadata
 - **Global Evolution** - Geographic diversity trends over time
 - **Career Longevity** - Survival analysis of tennis careers
@@ -70,25 +74,36 @@ players = pd.read_parquet(
     'https://raw.githubusercontent.com/sorukumar/tml-data/main/data/base/player_metrics.parquet'
 )
 
-# Or load enriched matches
-matches = pd.read_parquet('data/base/matches_enriched.parquet')
+# Or query directly with DuckDB (zero clone, streams only needed Parquet columns over HTTPS)
+import duckdb
+
+top_servers = duckdb.sql("""
+    SELECT player_name, total_matches, total_wins, gs_titles, grass_win_pct
+    FROM 'https://raw.githubusercontent.com/sorukumar/tml-data/main/data/base/player_metrics.parquet'
+    WHERE gs_titles >= 3
+    ORDER BY gs_titles DESC
+""").df()
 ```
+
+### **Use With Claude, Cursor, Antigravity, or VS Code (MCP)**
+
+Use the standalone zero-clone MCP server at [`sorukumar/tennis-mcp`](https://github.com/sorukumar/tennis-mcp) (no 265 MB repo clone required). Set `TML_DATA_DIR=/path/to/tml-data/data` if you already cloned `tml-data` locally.
 
 ### **Running Locally**
 
 ```bash
-# Clone the repository
-git clone https://github.com/sorukumar/tml-data.git
+# Shallow clone recommended (~265 MB full raw+parquet tree; --depth 1 skips git history)
+git clone --depth 1 https://github.com/sorukumar/tml-data.git
 cd tml-data
 
 # Install dependencies
 pip install -r requirements.txt
 
 # Run the complete pipeline
-python fetch_2026.py             # Step 1a: Fetch latest CSV (audit log)
-python merge_2026.py             # Step 1b: Merge into Master Parquet database
-python build_base_metrics.py      # Step 2: Build base metrics → Parquet (30s)
-python run_aggregations.py        # Step 3: Generate analyses → JSON/CSV (25s)
+python scripts/fetch_2026.py             # Step 1a: Fetch latest CSV (audit log)
+python scripts/merge_2026.py             # Step 1b: Merge into Master Parquet database
+python scripts/build_base_metrics.py     # Step 2: Build base metrics → Parquet + metadata.json
+python scripts/run_aggregations.py       # Step 3: Generate analyses → JSON/CSV
 ```
 
 ---
@@ -107,26 +122,27 @@ python run_aggregations.py        # Step 3: Generate analyses → JSON/CSV (25s)
                               ↓
 ┌─────────────────────────────────────────────────────────────┐
 │ TIER 2: Base Metrics Layer (Parquet)                        │
-│ • player_metrics.parquet - 7,534 players × 52 stats         │
-│ • matches_enriched.parquet - 197K matches with parsed scores│
-│ • head_to_head.parquet - 112K matchup records               │
-│ • Pre-calculated once, consumed by all analyses             │
+│ • player_metrics.parquet - 7,622 players × 58 stats         │
+│ • matches_enriched.parquet - 200K matches with parsed scores│
+│ • head_to_head.parquet - 113K matchup records               │
+│ • mcp_*.parquet - 7,663 Match Charting Project records      │
+│ • Pre-calculated once, consumed by all analyses & tennis-mcp│
 └─────────────────────────────────────────────────────────────┘
                               ↓
 ┌─────────────────────────────────────────────────────────────┐
 │ TIER 3: Analysis Outputs (JSON/CSV for viz)                 │
-│ • NBI, GSDI, StanTheMan, Network Graphs, etc.               │
+│ • NBI, GSDI, gs-breakthrough, Young Guns, Network Graphs    │
 │ • Format chosen per visualization needs                      │
 └─────────────────────────────────────────────────────────────┘
 ```
 
 **Why Parquet for Intermediate Files?**
-- ✅ **80% smaller** than CSV+Pickle (~40 MB vs ~270 MB)
-- ✅ **Faster loading** than CSV (columnar format)
+- ✅ **~85% smaller** than CSV+Pickle (~14 MB core base tables vs ~270 MB)
+- ✅ **Faster loading & predicate pushdown** with DuckDB / PyArrow
 - ✅ **Portable** across Python versions (unlike Pickle)
 - ✅ **Compressed** with zstd for optimal size/speed
 
-See [ARCHITECTURE.md](ARCHITECTURE.md) and [DATA_DICTIONARY.md](DATA_DICTIONARY.md) for complete details.
+See [docs/PROCESS_FLOW.md](docs/PROCESS_FLOW.md) and [docs/DATA_DICTIONARY.md](docs/DATA_DICTIONARY.md) for complete details.
 
 ---
 
@@ -217,9 +233,9 @@ Manual trigger: **Actions** tab → **Update Tennis Data** → **Run workflow**
 
 ---
 
-## 🎯 Integration with TennisAnalytics
+## 🎯 Integration with Tennis Analytics & `tennis-mcp`
 
-All [TennisAnalytics](https://github.com/sorukumar/TennisAnalytics) visualizations fetch data directly from this repository:
+All [Tennis Analytics](https://github.com/sorukumar/tennis-analytics) visualizations fetch data directly from this repository:
 
 ```javascript
 // Example: gs-breakthrough visualization
@@ -229,7 +245,7 @@ d3.csv("https://raw.githubusercontent.com/sorukumar/tml-data/main/data/gs-breakt
   });
 ```
 
-**No local data storage needed** - visualizations always use the latest data from GitHub!
+**No local data storage needed** - visualizations and [`sorukumar/tennis-mcp`](https://github.com/sorukumar/tennis-mcp) always use the latest data from GitHub!
 
 ---
 
@@ -237,9 +253,9 @@ d3.csv("https://raw.githubusercontent.com/sorukumar/tml-data/main/data/gs-breakt
 
 | Module | Output | Description |
 |--------|--------|-------------|
-| **NBI** | `gs_nailbiters.json` | Drama scores for 535 GS Finals/SF |
-| **GSDI** | `gs_dominance_rankings.json` | 227 most dominant GS campaigns |
-| **gs-breakthrough** | `gs_breakthrough_comparison.csv` | 58 GS champions' paths to first title |
+| **NBI** | `gs_nailbiters.json` | Drama scores for 687 GS Finals/SF |
+| **GSDI** | `gs_dominance_rankings.json` | 231 most dominant GS campaigns |
+| **gs-breakthrough** | `gs_breakthrough_comparison.csv` | 59 GS champions' paths to first title |
 | **Network** | 7 JSON files | Player matchup networks with metadata |
 | **Global Evolution** | 4 JSON files | Geographic diversity trends |
 | **Career Longevity** | 6 JSON files | Career length survival analysis |
@@ -266,10 +282,11 @@ python -m aggregations.gs_breakthrough
 
 ## 📈 Statistics
 
-- **Data Range**: 1968-2025
-- **Total Matches**: 197,911
-- **Unique Players**: 7,534
-- **H2H Matchups**: 112,435
+- **Data Range**: 1968–2026
+- **Total Matches**: 200,105
+- **Unique Players**: 7,622
+- **H2H Matchups**: 113,744
+- **Charted Matches (MCP)**: 7,663 (475 players)
 - **Analysis Files**: 35+
 - **Pipeline Speed**: ~3-4 minutes (complete)
 - **Update Frequency**: Monthly (automated)
@@ -281,16 +298,16 @@ python -m aggregations.gs_breakthrough
 Issues and pull requests welcome! Please:
 - Maintain backward compatibility for data schemas
 - Update documentation for any changes
-- Test with `python run_aggregations.py`
+- Test with `python scripts/run_aggregations.py`
 
 ---
 
 ## 📝 Data Attribution
 
 Raw match data sourced from:
-- [TML-Database](https://github.com/Tennismylife/TML-Database) (Jeff Sackmann's archive)
+- [TML-Database](https://github.com/Tennismylife/TML-Database) (ATP historical & live updates)
 - [Tennismylife Stats Portal](http://stats.tennismylife.org/tennis-match-database) (Live updates)
-- [Tennismylife Community](https://tennismylife.com)
+- [Match Charting Project](https://github.com/JeffSackmann/tennis_MatchChartingProject) (Point-by-point charting — CC BY-NC-SA 4.0)
 
 ---
 
@@ -298,19 +315,20 @@ Raw match data sourced from:
 
 MIT License - See [LICENSE](LICENSE) file for details.
 
-The source data from TML-Database is subject to its own license terms.
+The source data from TML-Database and the Match Charting Project (`CC BY-NC-SA 4.0`) remain subject to their respective license terms.
 
 ---
 
 ## 🔗 Links
 
-- **Live Visualizations**: https://sorukumar.github.io/TennisAnalytics/
-- **TennisAnalytics Repo**: https://github.com/sorukumar/TennisAnalytics
+- **Live Visualizations**: https://sorukumar.github.io/tennis-analytics/
+- **Tennis Analytics Repo**: https://github.com/sorukumar/tennis-analytics
+- **Tennis MCP Server**: https://github.com/sorukumar/tennis-mcp
 - **TML-Database**: https://github.com/Tennismylife/TML-Database
 - **Data Files**: https://github.com/sorukumar/tml-data/tree/main/data
 
 ---
 
-**Last Updated**: February 4, 2026  
-**Architecture Version**: 3.0 (Modular Pipeline)  
+**Last Updated**: November 2026  
+**Architecture Version**: 3.1 (Parquet Warehouse + MCP Charting Layer)  
 **Python**: 3.11+

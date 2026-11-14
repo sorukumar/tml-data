@@ -37,6 +37,12 @@ jobs:
       
       - name: 3. Run Analysis Pipeline
         run: python scripts/process_pipeline.py
+
+      - name: 4. Refresh Match Charting Project (MCP) Data
+        continue-on-error: true
+        run: |
+          python scripts/fetch_mcp.py
+          python scripts/build_mcp_base_metrics.py
       
       - name: Check for changes
         id: git-check
