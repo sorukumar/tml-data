@@ -85420,18 +85420,18 @@
       "active_span": "24 years (03-26)",
       "country": "SUI",
       "matches_won": 593,
-      "matches_played": 990,
-      "win_pct": 59.9,
+      "matches_played": 991,
+      "win_pct": 59.84,
       "win_pct_category": "51% - 60%",
-      "career_total_matches": 990,
-      "career_win_pct": 59.9,
+      "career_total_matches": 991,
+      "career_win_pct": 59.84,
       "gs_titles": 3,
       "peak_ranking": 3,
       "top_5_wins": 23,
       "top_5_matches": 103,
       "top_5_win_pct": 22.33,
       "was_top_5": true,
-      "unique_opponents": 337,
+      "unique_opponents": 338,
       "surface_wins": {
         "Clay": 203,
         "Hard": 347,
@@ -85441,12 +85441,12 @@
       "surface_matches": {
         "Clay": 328,
         "Carpet": 17,
-        "Hard": 574,
+        "Hard": 575,
         "Grass": 71
       },
       "surface_win_pcts": {
         "Clay": 61.89,
-        "Hard": 60.45,
+        "Hard": 60.35,
         "Carpet": 47.06,
         "Grass": 49.3
       },
@@ -85535,7 +85535,7 @@
         "Gstaad": 24,
         "Amersfoort": 2,
         "Umag": 16,
-        "Basel": 35,
+        "Basel": 36,
         "Adelaide": 1,
         "Davis Cup WG R1: ROU vs SUI": 1,
         "Barcelona": 19,
@@ -85657,7 +85657,7 @@
         "Cincinnati Masters": 57.58,
         "New Haven": 57.14,
         "Vienna": 54.55,
-        "Basel": 48.57,
+        "Basel": 47.22,
         "Canada Masters": 55.17,
         "Doha": 53.33,
         "Davis Cup G1 R1: SUI vs POL": 100.0,
@@ -87758,36 +87758,36 @@
       "decade": 2010,
       "active_span": "23 years (04-26)",
       "country": "SRB",
-      "matches_won": 1189,
-      "matches_played": 1430,
-      "win_pct": 83.15,
+      "matches_won": 1191,
+      "matches_played": 1434,
+      "win_pct": 83.05,
       "win_pct_category": "Above 70%",
-      "career_total_matches": 1430,
-      "career_win_pct": 83.15,
+      "career_total_matches": 1434,
+      "career_win_pct": 83.05,
       "gs_titles": 24,
       "peak_ranking": 1,
-      "top_5_wins": 129,
-      "top_5_matches": 214,
-      "top_5_win_pct": 60.28,
+      "top_5_wins": 130,
+      "top_5_matches": 215,
+      "top_5_win_pct": 60.47,
       "was_top_5": true,
-      "unique_opponents": 338,
+      "unique_opponents": 339,
       "surface_wins": {
         "Carpet": 9,
         "Clay": 302,
         "Grass": 131,
-        "Hard": 747
+        "Hard": 749
       },
       "surface_matches": {
         "Carpet": 13,
         "Clay": 377,
-        "Hard": 887,
+        "Hard": 891,
         "Grass": 153
       },
       "surface_win_pcts": {
         "Carpet": 69.23,
         "Clay": 80.11,
         "Grass": 85.62,
-        "Hard": 84.22
+        "Hard": 84.06
       },
       "tourney_wins": {
         "Davis Cup G2 R1: SCG vs LAT": 1,
@@ -87798,7 +87798,7 @@
         "Umag": 6,
         "US Open": 91,
         "Lyon": 1,
-        "Paris Masters": 51,
+        "Paris Masters": 52,
         "Zagreb": 3,
         "Davis Cup G1 R1: ISR vs SCG": 2,
         "Rotterdam": 8,
@@ -87833,7 +87833,7 @@
         "Halle": 4,
         "Beijing": 35,
         "Shanghai Masters": 39,
-        "Basel": 12,
+        "Basel": 13,
         "Tour Finals": 43,
         "Davis Cup WG R1: SRB vs USA": 2,
         "Davis Cup WG QF: CRO vs SRB": 2,
@@ -87891,7 +87891,7 @@
         "Cincinnati Masters": 58,
         "US Open": 106,
         "Lyon": 2,
-        "Paris Masters": 61,
+        "Paris Masters": 63,
         "Zagreb": 4,
         "Davis Cup G1 R1: ISR vs SCG": 2,
         "Rotterdam": 11,
@@ -87927,7 +87927,7 @@
         "Halle": 5,
         "Beijing": 35,
         "Shanghai Masters": 45,
-        "Basel": 14,
+        "Basel": 16,
         "Tour Finals": 56,
         "Davis Cup WG R1: SRB vs USA": 2,
         "Davis Cup WG QF: CRO vs SRB": 2,
@@ -87982,7 +87982,7 @@
         "Umag": 60.0,
         "US Open": 85.85,
         "Lyon": 50.0,
-        "Paris Masters": 83.61,
+        "Paris Masters": 82.54,
         "Zagreb": 75.0,
         "Davis Cup G1 R1: ISR vs SCG": 100.0,
         "Rotterdam": 72.73,
@@ -88017,7 +88017,7 @@
         "Halle": 80.0,
         "Beijing": 100.0,
         "Shanghai Masters": 86.67,
-        "Basel": 85.71,
+        "Basel": 81.25,
         "Tour Finals": 76.79,
         "Davis Cup WG R1: SRB vs USA": 100.0,
         "Davis Cup WG QF: CRO vs SRB": 100.0,
@@ -94510,31 +94510,31 @@
       "decade": 2010,
       "active_span": "19 years (08-26)",
       "country": "FRA",
-      "matches_won": 328,
-      "matches_played": 709,
-      "win_pct": 46.26,
+      "matches_won": 330,
+      "matches_played": 713,
+      "win_pct": 46.28,
       "win_pct_category": "41% - 50%",
-      "career_total_matches": 709,
-      "career_win_pct": 46.26,
+      "career_total_matches": 713,
+      "career_win_pct": 46.28,
       "gs_titles": 0,
       "peak_ranking": 17,
       "top_5_wins": 3,
-      "top_5_matches": 24,
-      "top_5_win_pct": 12.5,
+      "top_5_matches": 25,
+      "top_5_win_pct": 12.0,
       "was_top_5": false,
       "unique_opponents": 301,
       "surface_wins": {
-        "Hard": 233,
+        "Hard": 235,
         "Clay": 17,
         "Grass": 78
       },
       "surface_matches": {
         "Clay": 85,
-        "Hard": 489,
+        "Hard": 493,
         "Grass": 135
       },
       "surface_win_pcts": {
-        "Hard": 47.65,
+        "Hard": 47.67,
         "Clay": 20.0,
         "Grass": 57.78
       },
@@ -94605,7 +94605,8 @@
         "Davis Cup QLS R1: TPE vs FRA": 1,
         "Almaty": 3,
         "Houston": 1,
-        "Shanghai": 2
+        "Shanghai": 2,
+        "Vienna": 2
       },
       "tourney_matches": {
         "Roland Garros": 20,
@@ -94631,7 +94632,7 @@
         "Hamburg": 2,
         "Canada Masters": 17,
         "Winston-Salem": 12,
-        "Stockholm": 10,
+        "Stockholm": 11,
         "St. Petersburg": 10,
         "Marseille": 1,
         "Dubai": 2,
@@ -94668,7 +94669,7 @@
         "Doha": 2,
         "New York Open": 1,
         "Zhuhai": 5,
-        "Vienna": 1,
+        "Vienna": 4,
         "Rotterdam": 2,
         "Cologne 2": 3,
         "Nur-Sultan": 4,
@@ -94720,7 +94721,7 @@
         "Dusseldorf": 50.0,
         "Roland Garros": 15.0,
         "Winston-Salem": 58.33,
-        "Stockholm": 40.0,
+        "Stockholm": 36.36,
         "Indian Wells Masters": 47.83,
         "Geneva": 28.57,
         "'s-Hertogenbosch": 64.52,
@@ -94765,7 +94766,8 @@
         "Davis Cup QLS R1: TPE vs FRA": 100.0,
         "Almaty": 60.0,
         "Houston": 50.0,
-        "Shanghai": 66.67
+        "Shanghai": 66.67,
+        "Vienna": 50.0
       }
     },
     {
@@ -95188,18 +95190,18 @@
       "active_span": "19 years (08-26)",
       "country": "BUL",
       "matches_won": 491,
-      "matches_played": 809,
-      "win_pct": 60.69,
+      "matches_played": 810,
+      "win_pct": 60.62,
       "win_pct_category": "61% - 70%",
-      "career_total_matches": 809,
-      "career_win_pct": 60.69,
+      "career_total_matches": 810,
+      "career_win_pct": 60.62,
       "gs_titles": 0,
       "peak_ranking": 3,
       "top_5_wins": 20,
       "top_5_matches": 79,
       "top_5_win_pct": 25.32,
       "was_top_5": true,
-      "unique_opponents": 278,
+      "unique_opponents": 279,
       "surface_wins": {
         "Hard": 326,
         "Carpet": 2,
@@ -95208,12 +95210,12 @@
       },
       "surface_matches": {
         "Grass": 91,
-        "Hard": 531,
+        "Hard": 532,
         "Carpet": 2,
         "Clay": 185
       },
       "surface_win_pcts": {
-        "Hard": 61.39,
+        "Hard": 61.28,
         "Carpet": 100.0,
         "Grass": 60.44,
         "Clay": 58.38
@@ -95340,7 +95342,7 @@
         "Marrakech": 1,
         "ATP Finals": 5,
         "Laver Cup": 2,
-        "Vienna": 15,
+        "Vienna": 16,
         "Geneva": 7,
         "Los Cabos": 2,
         "ATP Cup": 3,
@@ -95405,7 +95407,7 @@
         "Barcelona": 45.45,
         "Laver Cup": 100.0,
         "Los Cabos": 50.0,
-        "Vienna": 53.33,
+        "Vienna": 50.0,
         "ATP Cup": 66.67,
         "Antwerp": 66.67,
         "Murray River Open": 66.67,
@@ -98144,8 +98146,8 @@
       "gs_titles": 0,
       "peak_ranking": 10,
       "top_5_wins": 4,
-      "top_5_matches": 32,
-      "top_5_win_pct": 12.5,
+      "top_5_matches": 33,
+      "top_5_win_pct": 12.12,
       "was_top_5": false,
       "unique_opponents": 241,
       "surface_wins": {
@@ -99405,33 +99407,33 @@
       "decade": 2020,
       "active_span": "14 years (13-26)",
       "country": "GER",
-      "matches_won": 255,
-      "matches_played": 541,
-      "win_pct": 47.13,
+      "matches_won": 260,
+      "matches_played": 548,
+      "win_pct": 47.45,
       "win_pct_category": "41% - 50%",
-      "career_total_matches": 541,
-      "career_win_pct": 47.13,
+      "career_total_matches": 548,
+      "career_win_pct": 47.45,
       "gs_titles": 0,
       "peak_ranking": 21,
       "top_5_wins": 5,
-      "top_5_matches": 31,
-      "top_5_win_pct": 16.13,
+      "top_5_matches": 30,
+      "top_5_win_pct": 16.67,
       "was_top_5": false,
-      "unique_opponents": 243,
+      "unique_opponents": 245,
       "surface_wins": {
         "Grass": 34,
         "Clay": 85,
-        "Hard": 136
+        "Hard": 141
       },
       "surface_matches": {
         "Clay": 170,
         "Grass": 71,
-        "Hard": 300
+        "Hard": 307
       },
       "surface_win_pcts": {
         "Grass": 47.89,
         "Clay": 50.0,
-        "Hard": 45.33
+        "Hard": 45.93
       },
       "tourney_wins": {
         "Wimbledon": 13,
@@ -99456,7 +99458,7 @@
         "Winston-Salem": 8,
         "Davis Cup WG PO: GER vs POL": 2,
         "Antwerp": 6,
-        "Paris Masters": 6,
+        "Paris Masters": 8,
         "Indian Wells Masters": 7,
         "Marrakech": 2,
         "Monte Carlo Masters": 10,
@@ -99470,7 +99472,7 @@
         "Budapest": 2,
         "Madrid Masters": 12,
         "Tokyo": 2,
-        "Basel": 4,
+        "Basel": 7,
         "Sofia": 5,
         "Halle": 5,
         "Canada Masters": 1,
@@ -99538,7 +99540,7 @@
         "Rio Olympics": 1,
         "Davis Cup WG PO: GER vs POL": 2,
         "Antwerp": 11,
-        "Paris Masters": 13,
+        "Paris Masters": 16,
         "Dubai": 14,
         "Marrakech": 5,
         "Rome Masters": 12,
@@ -99551,7 +99553,7 @@
         "Budapest": 3,
         "Madrid Masters": 19,
         "Tokyo": 4,
-        "Basel": 7,
+        "Basel": 11,
         "Brisbane": 1,
         "Sofia": 9,
         "Washington": 1,
@@ -99616,7 +99618,7 @@
         "Winston-Salem": 61.54,
         "Davis Cup WG PO: GER vs POL": 100.0,
         "Antwerp": 54.55,
-        "Paris Masters": 46.15,
+        "Paris Masters": 50.0,
         "Indian Wells Masters": 41.18,
         "Marrakech": 40.0,
         "Monte Carlo Masters": 52.63,
@@ -99630,7 +99632,7 @@
         "Budapest": 66.67,
         "Madrid Masters": 63.16,
         "Tokyo": 50.0,
-        "Basel": 57.14,
+        "Basel": 63.64,
         "Sofia": 55.56,
         "Halle": 29.41,
         "Canada Masters": 25.0,
@@ -100171,32 +100173,32 @@
       "decade": 2020,
       "active_span": "14 years (13-26)",
       "country": "GER",
-      "matches_won": 575,
-      "matches_played": 809,
-      "win_pct": 71.08,
+      "matches_won": 582,
+      "matches_played": 819,
+      "win_pct": 71.06,
       "win_pct_category": "Above 70%",
-      "career_total_matches": 809,
-      "career_win_pct": 71.08,
+      "career_total_matches": 819,
+      "career_win_pct": 71.06,
       "gs_titles": 2,
-      "peak_ranking": 2,
-      "top_5_wins": 27,
-      "top_5_matches": 80,
-      "top_5_win_pct": 33.75,
+      "peak_ranking": 1,
+      "top_5_wins": 29,
+      "top_5_matches": 83,
+      "top_5_win_pct": 34.94,
       "was_top_5": true,
-      "unique_opponents": 250,
+      "unique_opponents": 251,
       "surface_wins": {
         "Clay": 189,
-        "Hard": 332,
+        "Hard": 339,
         "Grass": 54
       },
       "surface_matches": {
         "Clay": 255,
-        "Hard": 475,
+        "Hard": 485,
         "Grass": 79
       },
       "surface_win_pcts": {
         "Clay": 74.12,
-        "Hard": 69.89,
+        "Hard": 69.9,
         "Grass": 68.35
       },
       "tourney_wins": {
@@ -100230,8 +100232,8 @@
         "Canada Masters": 16,
         "Laver Cup": 8,
         "Shenzhen": 1,
-        "Vienna": 15,
-        "ATP Finals": 2,
+        "Vienna": 18,
+        "ATP Finals": 6,
         "Davis Cup WG R1: AUS vs GER": 2,
         "Acapulco": 16,
         "Davis Cup WG QF: ESP vs GER": 1,
@@ -100301,9 +100303,9 @@
         "'s-Hertogenbosch": 3,
         "Laver Cup": 11,
         "Shenzhen": 2,
-        "Vienna": 19,
-        "Paris Masters": 27,
-        "ATP Finals": 6,
+        "Vienna": 23,
+        "Paris Masters": 28,
+        "ATP Finals": 11,
         "Davis Cup WG R1: AUS vs GER": 2,
         "Acapulco": 23,
         "Davis Cup WG QF: ESP vs GER": 2,
@@ -100363,13 +100365,13 @@
         "Canada Masters": 69.57,
         "Laver Cup": 72.73,
         "Shenzhen": 50.0,
-        "Vienna": 78.95,
-        "ATP Finals": 33.33,
+        "Vienna": 78.26,
+        "ATP Finals": 54.55,
         "Davis Cup WG R1: AUS vs GER": 100.0,
         "Acapulco": 69.57,
         "Davis Cup WG QF: ESP vs GER": 50.0,
         "Basel": 50.0,
-        "Paris Masters": 74.07,
+        "Paris Masters": 71.43,
         "Tour Finals": 65.0,
         "Davis Cup QLS R1: GER vs HUN": 100.0,
         "Marrakech": 50.0,
@@ -101012,31 +101014,31 @@
       "decade": 2020,
       "active_span": "14 years (13-26)",
       "country": "RUS",
-      "matches_won": 338,
-      "matches_played": 581,
-      "win_pct": 58.18,
+      "matches_won": 339,
+      "matches_played": 584,
+      "win_pct": 58.05,
       "win_pct_category": "51% - 60%",
-      "career_total_matches": 581,
-      "career_win_pct": 58.18,
+      "career_total_matches": 584,
+      "career_win_pct": 58.05,
       "gs_titles": 0,
       "peak_ranking": 8,
       "top_5_wins": 7,
-      "top_5_matches": 43,
-      "top_5_win_pct": 16.28,
+      "top_5_matches": 44,
+      "top_5_win_pct": 15.91,
       "was_top_5": false,
       "unique_opponents": 237,
       "surface_wins": {
-        "Hard": 219,
+        "Hard": 220,
         "Clay": 85,
         "Grass": 34
       },
       "surface_matches": {
-        "Hard": 381,
+        "Hard": 384,
         "Clay": 146,
         "Grass": 54
       },
       "surface_win_pcts": {
-        "Hard": 57.48,
+        "Hard": 57.29,
         "Clay": 58.22,
         "Grass": 62.96
       },
@@ -101072,7 +101074,7 @@
         "Canada Masters": 16,
         "Davis Cup G1 R2: RUS vs BLR": 2,
         "Shanghai Masters": 3,
-        "Paris Masters": 18,
+        "Paris Masters": 19,
         "Davis Cup QLS R1: SUI vs RUS": 2,
         "Madrid Masters": 8,
         "Rome Masters": 11,
@@ -101109,7 +101111,7 @@
         "Kitzbuhel": 3,
         "US Open": 25,
         "Chengdu": 6,
-        "Vienna": 21,
+        "Vienna": 22,
         "Doha": 15,
         "Auckland": 5,
         "Australian Open": 32,
@@ -101131,7 +101133,7 @@
         "Davis Cup WG PO: RUS vs HUN": 2,
         "Beijing": 15,
         "Shanghai Masters": 8,
-        "Paris Masters": 26,
+        "Paris Masters": 28,
         "Next Gen Finals": 3,
         "Rome Masters": 20,
         "Washington": 5,
@@ -101175,7 +101177,7 @@
         "Kitzbuhel": 66.67,
         "US Open": 60.0,
         "Chengdu": 83.33,
-        "Vienna": 57.14,
+        "Vienna": 54.55,
         "Doha": 66.67,
         "Australian Open": 68.75,
         "Indian Wells Masters": 47.06,
@@ -101198,7 +101200,7 @@
         "Canada Masters": 66.67,
         "Davis Cup G1 R2: RUS vs BLR": 100.0,
         "Shanghai Masters": 37.5,
-        "Paris Masters": 69.23,
+        "Paris Masters": 67.86,
         "Davis Cup QLS R1: SUI vs RUS": 100.0,
         "Madrid Masters": 47.06,
         "Rome Masters": 55.0,
@@ -101801,33 +101803,33 @@
       "decade": 2010,
       "active_span": "13 years (14-26)",
       "country": "GEO",
-      "matches_won": 167,
-      "matches_played": 358,
-      "win_pct": 46.65,
+      "matches_won": 168,
+      "matches_played": 360,
+      "win_pct": 46.67,
       "win_pct_category": "41% - 50%",
-      "career_total_matches": 358,
-      "career_win_pct": 46.65,
+      "career_total_matches": 360,
+      "career_win_pct": 46.67,
       "gs_titles": 0,
       "peak_ranking": 16,
       "top_5_wins": 3,
-      "top_5_matches": 15,
-      "top_5_win_pct": 20.0,
+      "top_5_matches": 16,
+      "top_5_win_pct": 18.75,
       "was_top_5": false,
-      "unique_opponents": 196,
+      "unique_opponents": 197,
       "surface_wins": {
-        "Hard": 100,
+        "Hard": 101,
         "Grass": 16,
         "Clay": 49,
         "Carpet": 2
       },
       "surface_matches": {
         "Clay": 107,
-        "Hard": 212,
+        "Hard": 214,
         "Grass": 36,
         "Carpet": 3
       },
       "surface_win_pcts": {
-        "Hard": 47.17,
+        "Hard": 47.2,
         "Grass": 44.44,
         "Clay": 45.79,
         "Carpet": 66.67
@@ -101840,7 +101842,7 @@
         "Davis Cup G2 PO: GEO vs ZIM": 2,
         "Kitzbuhel": 4,
         "Metz": 10,
-        "Vienna": 2,
+        "Vienna": 3,
         "Davis Cup G2 R1: FIN vs GEO": 2,
         "Sofia": 3,
         "Memphis": 4,
@@ -101901,7 +101903,7 @@
         "Cincinnati Masters": 8,
         "Metz": 16,
         "Shenzhen": 1,
-        "Vienna": 7,
+        "Vienna": 9,
         "Sydney": 2,
         "Davis Cup G2 R1: FIN vs GEO": 2,
         "Sofia": 7,
@@ -101961,7 +101963,7 @@
         "Davis Cup G2 PO: GEO vs ZIM": 100.0,
         "Kitzbuhel": 50.0,
         "Metz": 62.5,
-        "Vienna": 28.57,
+        "Vienna": 33.33,
         "Davis Cup G2 R1: FIN vs GEO": 100.0,
         "Sofia": 42.86,
         "Memphis": 80.0,
@@ -102009,31 +102011,31 @@
       "decade": 2020,
       "active_span": "13 years (14-26)",
       "country": "USA",
-      "matches_won": 276,
-      "matches_played": 505,
-      "win_pct": 54.65,
+      "matches_won": 277,
+      "matches_played": 510,
+      "win_pct": 54.31,
       "win_pct_category": "51% - 60%",
-      "career_total_matches": 505,
-      "career_win_pct": 54.65,
+      "career_total_matches": 510,
+      "career_win_pct": 54.31,
       "gs_titles": 0,
       "peak_ranking": 8,
-      "top_5_wins": 5,
-      "top_5_matches": 26,
-      "top_5_win_pct": 19.23,
+      "top_5_wins": 6,
+      "top_5_matches": 29,
+      "top_5_win_pct": 20.69,
       "was_top_5": false,
-      "unique_opponents": 207,
+      "unique_opponents": 208,
       "surface_wins": {
-        "Hard": 191,
+        "Hard": 192,
         "Grass": 33,
         "Clay": 52
       },
       "surface_matches": {
-        "Hard": 348,
+        "Hard": 353,
         "Clay": 102,
         "Grass": 55
       },
       "surface_win_pcts": {
-        "Hard": 54.89,
+        "Hard": 54.39,
         "Grass": 60.0,
         "Clay": 50.98
       },
@@ -102086,7 +102088,8 @@
         "Monte Carlo Masters": 1,
         "Hamburg": 2,
         "Halle": 5,
-        "Shanghai": 1
+        "Shanghai": 1,
+        "ATP Finals": 1
       },
       "tourney_matches": {
         "Washington": 21,
@@ -102119,8 +102122,8 @@
         "Queen's Club": 12,
         "Davis Cup WG SF: CRO vs USA": 2,
         "Tokyo": 11,
-        "Vienna": 12,
-        "Paris Masters": 10,
+        "Vienna": 13,
+        "Paris Masters": 11,
         "Next Gen ATP Finals": 3,
         "Sydney": 1,
         "New York Open": 1,
@@ -102155,7 +102158,8 @@
         "Hamburg": 4,
         "Davis Cup QLS R2: USA vs CZE": 2,
         "Halle": 5,
-        "Shanghai": 2
+        "Shanghai": 2,
+        "ATP Finals": 3
       },
       "tourney_win_pcts": {
         "Winston-Salem": 50.0,
@@ -102177,7 +102181,7 @@
         "Canada Masters": 50.0,
         "US Open": 71.05,
         "Tokyo": 54.55,
-        "Paris Masters": 40.0,
+        "Paris Masters": 36.36,
         "Next Gen ATP Finals": 33.33,
         "Acapulco": 55.56,
         "Madrid Masters": 50.0,
@@ -102190,7 +102194,7 @@
         "Santiago": 50.0,
         "Barcelona": 28.57,
         "Tokyo Olympics": 50.0,
-        "Vienna": 58.33,
+        "Vienna": 53.85,
         "Stockholm": 66.67,
         "Davis Cup Finals RR: USA vs COL": 100.0,
         "Roland Garros": 50.0,
@@ -102206,7 +102210,8 @@
         "Monte Carlo Masters": 50.0,
         "Hamburg": 50.0,
         "Halle": 100.0,
-        "Shanghai": 50.0
+        "Shanghai": 50.0,
+        "ATP Finals": 33.33
       }
     },
     {
@@ -102417,11 +102422,11 @@
       "active_span": "13 years (14-26)",
       "country": "RUS",
       "matches_won": 400,
-      "matches_played": 626,
-      "win_pct": 63.9,
+      "matches_played": 628,
+      "win_pct": 63.69,
       "win_pct_category": "61% - 70%",
-      "career_total_matches": 626,
-      "career_win_pct": 63.9,
+      "career_total_matches": 628,
+      "career_win_pct": 63.69,
       "gs_titles": 0,
       "peak_ranking": 5,
       "top_5_wins": 13,
@@ -102435,12 +102440,12 @@
         "Grass": 23
       },
       "surface_matches": {
-        "Hard": 433,
+        "Hard": 435,
         "Clay": 156,
         "Grass": 37
       },
       "surface_win_pcts": {
-        "Hard": 63.05,
+        "Hard": 62.76,
         "Clay": 66.67,
         "Grass": 62.16
       },
@@ -102543,8 +102548,8 @@
         "Chengdu": 1,
         "Beijing": 15,
         "Shanghai Masters": 13,
-        "Vienna": 18,
-        "Paris Masters": 15,
+        "Vienna": 19,
+        "Paris Masters": 16,
         "Next Gen Finals": 5,
         "Doha": 27,
         "Montpellier": 6,
@@ -102622,7 +102627,7 @@
         "Rotterdam": 72.73,
         "Monte Carlo Masters": 63.16,
         "Washington": 61.54,
-        "Vienna": 66.67,
+        "Vienna": 63.16,
         "Next Gen ATP Finals": 60.0,
         "Sydney": 50.0,
         "Marseille": 75.0,
@@ -102639,7 +102644,7 @@
         "Dubai": 76.92,
         "Rome Masters": 56.25,
         "Roland Garros": 69.23,
-        "Paris Masters": 46.67,
+        "Paris Masters": 43.75,
         "Tour Finals": 30.77,
         "ATP Cup": 100.0,
         "Madrid Masters": 70.59,
@@ -102670,32 +102675,32 @@
       "decade": 2020,
       "active_span": "12 years (15-26)",
       "country": "USA",
-      "matches_won": 363,
-      "matches_played": 594,
-      "win_pct": 61.11,
+      "matches_won": 373,
+      "matches_played": 606,
+      "win_pct": 61.55,
       "win_pct_category": "61% - 70%",
-      "career_total_matches": 594,
-      "career_win_pct": 61.11,
+      "career_total_matches": 606,
+      "career_win_pct": 61.55,
       "gs_titles": 0,
       "peak_ranking": 4,
       "top_5_wins": 13,
-      "top_5_matches": 46,
-      "top_5_win_pct": 28.26,
+      "top_5_matches": 47,
+      "top_5_win_pct": 27.66,
       "was_top_5": true,
       "unique_opponents": 231,
       "surface_wins": {
         "Grass": 57,
-        "Hard": 251,
+        "Hard": 261,
         "Clay": 55
       },
       "surface_matches": {
         "Grass": 85,
-        "Hard": 411,
+        "Hard": 423,
         "Clay": 98
       },
       "surface_win_pcts": {
         "Grass": 67.06,
-        "Hard": 61.07,
+        "Hard": 61.7,
         "Clay": 56.12
       },
       "tourney_wins": {
@@ -102719,7 +102724,7 @@
         "Lyon": 8,
         "Wimbledon": 22,
         "Cabo San Lucas": 1,
-        "Basel": 5,
+        "Basel": 8,
         "Next Gen ATP Finals": 1,
         "Auckland": 2,
         "Australian Open": 19,
@@ -102731,7 +102736,7 @@
         "'s-Hertogenbosch": 1,
         "Eastbourne": 17,
         "Laver Cup": 4,
-        "Paris Masters": 7,
+        "Paris Masters": 10,
         "Davis Cup Finals RR: USA vs ITA": 1,
         "ATP Cup": 3,
         "Davis Cup QLS R1: USA vs UZB": 1,
@@ -102742,7 +102747,7 @@
         "Cagliari": 2,
         "San Diego": 1,
         "St. Petersburg": 4,
-        "Stockholm": 1,
+        "Stockholm": 5,
         "Dallas": 8,
         "Davis Cup QLS R1: USA vs COL": 1,
         "Canada Masters": 8,
@@ -102786,7 +102791,7 @@
         "Tokyo": 13,
         "Shanghai Masters": 13,
         "Antwerp": 4,
-        "Basel": 10,
+        "Basel": 14,
         "Newport": 1,
         "Los Cabos": 11,
         "Chengdu": 8,
@@ -102794,7 +102799,7 @@
         "Lyon": 11,
         "Eastbourne": 19,
         "Cabo San Lucas": 2,
-        "Stockholm": 4,
+        "Stockholm": 8,
         "Next Gen ATP Finals": 3,
         "Brisbane": 1,
         "Auckland": 3,
@@ -102805,7 +102810,7 @@
         "Rome Masters": 11,
         "'s-Hertogenbosch": 3,
         "Laver Cup": 7,
-        "Paris Masters": 14,
+        "Paris Masters": 18,
         "Davis Cup Finals RR: USA vs CAN": 1,
         "Davis Cup Finals RR: USA vs ITA": 1,
         "ATP Cup": 6,
@@ -102859,7 +102864,7 @@
         "Lyon": 72.73,
         "Wimbledon": 68.75,
         "Cabo San Lucas": 50.0,
-        "Basel": 50.0,
+        "Basel": 57.14,
         "Next Gen ATP Finals": 33.33,
         "Auckland": 66.67,
         "Australian Open": 65.52,
@@ -102871,7 +102876,7 @@
         "'s-Hertogenbosch": 33.33,
         "Eastbourne": 89.47,
         "Laver Cup": 57.14,
-        "Paris Masters": 50.0,
+        "Paris Masters": 55.56,
         "Davis Cup Finals RR: USA vs ITA": 100.0,
         "ATP Cup": 50.0,
         "Davis Cup QLS R1: USA vs UZB": 100.0,
@@ -102882,7 +102887,7 @@
         "Cagliari": 66.67,
         "San Diego": 50.0,
         "St. Petersburg": 66.67,
-        "Stockholm": 25.0,
+        "Stockholm": 62.5,
         "Dallas": 66.67,
         "Davis Cup QLS R1: USA vs COL": 100.0,
         "Canada Masters": 50.0,
@@ -103022,32 +103027,32 @@
       "decade": 2020,
       "active_span": "12 years (15-26)",
       "country": "USA",
-      "matches_won": 247,
-      "matches_played": 404,
-      "win_pct": 61.14,
+      "matches_won": 252,
+      "matches_played": 411,
+      "win_pct": 61.31,
       "win_pct_category": "61% - 70%",
-      "career_total_matches": 404,
-      "career_win_pct": 61.14,
+      "career_total_matches": 411,
+      "career_win_pct": 61.31,
       "gs_titles": 0,
       "peak_ranking": 9,
       "top_5_wins": 8,
-      "top_5_matches": 27,
-      "top_5_win_pct": 29.63,
+      "top_5_matches": 28,
+      "top_5_win_pct": 28.57,
       "was_top_5": false,
-      "unique_opponents": 177,
+      "unique_opponents": 180,
       "surface_wins": {
         "Clay": 49,
-        "Hard": 167,
+        "Hard": 172,
         "Grass": 31
       },
       "surface_matches": {
-        "Hard": 273,
+        "Hard": 280,
         "Clay": 84,
         "Grass": 47
       },
       "surface_win_pcts": {
         "Clay": 58.33,
-        "Hard": 61.17,
+        "Hard": 61.43,
         "Grass": 65.96
       },
       "tourney_wins": {
@@ -103066,7 +103071,7 @@
         "Roland Garros": 11,
         "Sardinia": 1,
         "Nur-Sultan": 2,
-        "Paris Masters": 6,
+        "Paris Masters": 9,
         "Murray River Open": 1,
         "Rotterdam": 2,
         "Monte Carlo Masters": 1,
@@ -103094,7 +103099,7 @@
         "Los Cabos": 1,
         "Shanghai Masters": 4,
         "Tokyo": 3,
-        "Vienna": 1,
+        "Vienna": 3,
         "Dallas": 8,
         "'s-Hertogenbosch": 1,
         "Paris Olympics": 3,
@@ -103123,7 +103128,7 @@
         "Sardinia": 2,
         "Antwerp": 1,
         "Nur-Sultan": 3,
-        "Paris Masters": 11,
+        "Paris Masters": 15,
         "Murray River Open": 2,
         "Rotterdam": 3,
         "Cagliari": 1,
@@ -103150,7 +103155,7 @@
         "Davis Cup Finals RR: USA vs KAZ": 1,
         "Davis Cup Finals RR: USA vs NED": 1,
         "Gijon": 4,
-        "Vienna": 4,
+        "Vienna": 7,
         "Stuttgart": 2,
         "Newport": 2,
         "Los Cabos": 2,
@@ -103182,7 +103187,7 @@
         "Roland Garros": 57.89,
         "Sardinia": 50.0,
         "Nur-Sultan": 66.67,
-        "Paris Masters": 54.55,
+        "Paris Masters": 60.0,
         "Murray River Open": 50.0,
         "Rotterdam": 66.67,
         "Monte Carlo Masters": 50.0,
@@ -103210,7 +103215,7 @@
         "Los Cabos": 50.0,
         "Shanghai Masters": 66.67,
         "Tokyo": 50.0,
-        "Vienna": 25.0,
+        "Vienna": 42.86,
         "Dallas": 80.0,
         "'s-Hertogenbosch": 25.0,
         "Paris Olympics": 75.0,
@@ -103223,31 +103228,31 @@
       "decade": 2020,
       "active_span": "11 years (16-26)",
       "country": "NOR",
-      "matches_won": 325,
-      "matches_played": 498,
-      "win_pct": 65.26,
+      "matches_won": 330,
+      "matches_played": 506,
+      "win_pct": 65.22,
       "win_pct_category": "61% - 70%",
-      "career_total_matches": 498,
-      "career_win_pct": 65.26,
+      "career_total_matches": 506,
+      "career_win_pct": 65.22,
       "gs_titles": 0,
       "peak_ranking": 2,
-      "top_5_wins": 7,
-      "top_5_matches": 29,
-      "top_5_win_pct": 24.14,
+      "top_5_wins": 8,
+      "top_5_matches": 31,
+      "top_5_win_pct": 25.81,
       "was_top_5": true,
       "unique_opponents": 207,
       "surface_wins": {
-        "Hard": 140,
+        "Hard": 145,
         "Clay": 180,
         "Grass": 5
       },
       "surface_matches": {
-        "Hard": 242,
+        "Hard": 250,
         "Clay": 243,
         "Grass": 13
       },
       "surface_win_pcts": {
-        "Hard": 57.85,
+        "Hard": 58.0,
         "Clay": 74.07,
         "Grass": 38.46
       },
@@ -103292,7 +103297,7 @@
         "San Diego": 4,
         "Indian Wells Masters": 9,
         "Vienna": 2,
-        "Paris Masters": 3,
+        "Paris Masters": 7,
         "Tour Finals": 5,
         "Davis Cup WG1 PO: UKR vs NOR": 2,
         "Davis Cup QLS R1: KAZ vs NOR": 1,
@@ -103305,7 +103310,7 @@
         "Beijing": 2,
         "Shanghai Masters": 2,
         "Tokyo": 1,
-        "Basel": 3,
+        "Basel": 4,
         "Davis Cup WG1 PO: NOR vs LAT": 1,
         "Los Cabos": 3,
         "Paris Olympics": 3,
@@ -103350,8 +103355,8 @@
         "Davis Cup G2 R1: NOR vs GEO": 2,
         "St. Petersburg": 3,
         "Zhuhai": 1,
-        "Stockholm": 7,
-        "Paris Masters": 10,
+        "Stockholm": 8,
+        "Paris Masters": 15,
         "Next Gen Finals": 3,
         "ATP Cup": 6,
         "Buenos Aires": 9,
@@ -103378,7 +103383,7 @@
         "Davis Cup WG1 R1: IND vs NOR": 1,
         "Seoul": 2,
         "Tokyo": 5,
-        "Basel": 7,
+        "Basel": 9,
         "United Cup": 9,
         "Estoril": 7,
         "Beijing": 3,
@@ -103437,7 +103442,7 @@
         "San Diego": 100.0,
         "Indian Wells Masters": 60.0,
         "Vienna": 50.0,
-        "Paris Masters": 30.0,
+        "Paris Masters": 46.67,
         "Tour Finals": 55.56,
         "Davis Cup WG1 PO: UKR vs NOR": 100.0,
         "Davis Cup QLS R1: KAZ vs NOR": 50.0,
@@ -103450,12 +103455,12 @@
         "Beijing": 66.67,
         "Shanghai Masters": 50.0,
         "Tokyo": 20.0,
-        "Basel": 42.86,
+        "Basel": 44.44,
         "Davis Cup WG1 PO: NOR vs LAT": 100.0,
         "Los Cabos": 75.0,
         "Paris Olympics": 75.0,
         "Davis Cup WG1 R1: NOR vs POR": 50.0,
-        "Stockholm": 71.43,
+        "Stockholm": 62.5,
         "ATP Tour Finals": 50.0,
         "Davis Cup QLS R1: NOR vs ARG": 100.0,
         "Dallas": 80.0,
@@ -103470,12 +103475,12 @@
       "decade": 2020,
       "active_span": "11 years (16-26)",
       "country": "POL",
-      "matches_won": 253,
-      "matches_played": 425,
-      "win_pct": 59.53,
+      "matches_won": 254,
+      "matches_played": 428,
+      "win_pct": 59.35,
       "win_pct_category": "51% - 60%",
-      "career_total_matches": 425,
-      "career_win_pct": 59.53,
+      "career_total_matches": 428,
+      "career_win_pct": 59.35,
       "gs_titles": 0,
       "peak_ranking": 6,
       "top_5_wins": 11,
@@ -103484,18 +103489,18 @@
       "was_top_5": false,
       "unique_opponents": 181,
       "surface_wins": {
-        "Hard": 175,
+        "Hard": 176,
         "Clay": 48,
         "Grass": 30
       },
       "surface_matches": {
-        "Hard": 290,
+        "Hard": 293,
         "Clay": 85,
         "nan": 2,
         "Grass": 48
       },
       "surface_win_pcts": {
-        "Hard": 60.34,
+        "Hard": 60.07,
         "Clay": 56.47,
         "Grass": 62.5
       },
@@ -103538,7 +103543,7 @@
         "Antwerp": 1,
         "United Cup": 11,
         "Stuttgart": 2,
-        "Basel": 4,
+        "Basel": 5,
         "Davis Cup WG1 PO: UZB vs POL": 1,
         "Estoril": 4,
         "Tokyo": 1,
@@ -103581,7 +103586,7 @@
         "Metz": 8,
         "Tokyo": 4,
         "Vienna": 7,
-        "Paris Masters": 13,
+        "Paris Masters": 14,
         "ATP Cup": 7,
         "Auckland": 4,
         "Rotterdam": 14,
@@ -103599,7 +103604,7 @@
         "United Cup": 19,
         "Estoril": 5,
         "Laver Cup": 1,
-        "Basel": 5,
+        "Basel": 7,
         "Davis Cup WG1 PO: UZB vs POL": 1,
         "Geneva": 5,
         "'s-Hertogenbosch": 3,
@@ -103641,13 +103646,13 @@
         "Cincinnati Masters": 52.94,
         "Metz": 75.0,
         "San Diego": 50.0,
-        "Paris Masters": 53.85,
+        "Paris Masters": 50.0,
         "Halle": 68.75,
         "Astana": 66.67,
         "Antwerp": 50.0,
         "United Cup": 57.89,
         "Stuttgart": 40.0,
-        "Basel": 80.0,
+        "Basel": 71.43,
         "Davis Cup WG1 PO: UZB vs POL": 100.0,
         "Estoril": 80.0,
         "Tokyo": 25.0,
@@ -103831,31 +103836,31 @@
       "decade": 2020,
       "active_span": "11 years (16-26)",
       "country": "ITA",
-      "matches_won": 178,
-      "matches_played": 373,
-      "win_pct": 47.72,
+      "matches_won": 179,
+      "matches_played": 376,
+      "win_pct": 47.61,
       "win_pct_category": "41% - 50%",
-      "career_total_matches": 373,
-      "career_win_pct": 47.72,
+      "career_total_matches": 376,
+      "career_win_pct": 47.61,
       "gs_titles": 0,
       "peak_ranking": 21,
       "top_5_wins": 2,
       "top_5_matches": 20,
       "top_5_win_pct": 10.0,
       "was_top_5": false,
-      "unique_opponents": 175,
+      "unique_opponents": 176,
       "surface_wins": {
-        "Hard": 92,
+        "Hard": 93,
         "Clay": 57,
         "Grass": 29
       },
       "surface_matches": {
         "Clay": 121,
-        "Hard": 199,
+        "Hard": 202,
         "Grass": 53
       },
       "surface_win_pcts": {
-        "Hard": 46.23,
+        "Hard": 46.04,
         "Clay": 47.11,
         "Grass": 54.72
       },
@@ -103903,7 +103908,7 @@
         "Davis Cup Finals RR: ITA vs CHI": 1,
         "Davis Cup Finals RR: ITA vs SWE": 1,
         "Shanghai Masters": 2,
-        "Stockholm": 4,
+        "Stockholm": 5,
         "Adelaide": 1,
         "Indian Wells Masters": 1,
         "Madrid Masters": 2,
@@ -103947,7 +103952,7 @@
         "Auckland": 3,
         "Hamburg": 1,
         "Sardinia": 2,
-        "Paris Masters": 8,
+        "Paris Masters": 9,
         "Murray River Open": 1,
         "Montpellier": 6,
         "Rotterdam": 4,
@@ -103984,7 +103989,7 @@
         "Davis Cup Finals RR: ITA vs CHI": 1,
         "Davis Cup Finals RR: ITA vs SWE": 1,
         "Beijing": 2,
-        "Stockholm": 7,
+        "Stockholm": 9,
         "United Cup": 2,
         "Adelaide": 2,
         "Bucharest": 1,
@@ -104015,7 +104020,7 @@
         "Roland Garros": 55.56,
         "Sardinia": 50.0,
         "Vienna": 50.0,
-        "Paris Masters": 37.5,
+        "Paris Masters": 33.33,
         "Montpellier": 66.67,
         "Dubai": 50.0,
         "Cagliari": 100.0,
@@ -104040,7 +104045,7 @@
         "Davis Cup Finals RR: ITA vs CHI": 100.0,
         "Davis Cup Finals RR: ITA vs SWE": 100.0,
         "Shanghai Masters": 40.0,
-        "Stockholm": 57.14,
+        "Stockholm": 55.56,
         "Adelaide": 50.0,
         "Indian Wells Masters": 16.67,
         "Madrid Masters": 28.57,
@@ -104058,33 +104063,33 @@
       "decade": 2020,
       "active_span": "11 years (16-26)",
       "country": "RUS",
-      "matches_won": 468,
-      "matches_played": 661,
-      "win_pct": 70.8,
+      "matches_won": 473,
+      "matches_played": 670,
+      "win_pct": 70.6,
       "win_pct_category": "Above 70%",
-      "career_total_matches": 661,
-      "career_win_pct": 70.8,
+      "career_total_matches": 670,
+      "career_win_pct": 70.6,
       "gs_titles": 1,
       "peak_ranking": 1,
       "top_5_wins": 18,
-      "top_5_matches": 58,
-      "top_5_win_pct": 31.03,
+      "top_5_matches": 61,
+      "top_5_win_pct": 29.51,
       "was_top_5": true,
-      "unique_opponents": 217,
+      "unique_opponents": 218,
       "surface_wins": {
         "Grass": 57,
         "Clay": 52,
-        "Hard": 359
+        "Hard": 364
       },
       "surface_matches": {
         "Clay": 91,
         "Grass": 85,
-        "Hard": 485
+        "Hard": 494
       },
       "surface_win_pcts": {
         "Grass": 67.06,
         "Clay": 57.14,
-        "Hard": 74.02
+        "Hard": 73.68
       },
       "tourney_wins": {
         "'s-Hertogenbosch": 10,
@@ -104122,7 +104127,7 @@
         "Barcelona": 4,
         "Cincinnati Masters": 16,
         "ATP Cup": 11,
-        "Vienna": 12,
+        "Vienna": 15,
         "Tour Finals": 11,
         "Madrid Masters": 11,
         "Roland Garros": 10,
@@ -104146,7 +104151,8 @@
         "ATP Tour Finals": 1,
         "Almaty": 8,
         "Hangzhou": 4,
-        "Shanghai": 4
+        "Shanghai": 4,
+        "ATP Finals": 2
       },
       "tourney_matches": {
         "Nice": 1,
@@ -104185,7 +104191,7 @@
         "Rome Masters": 20,
         "Davis Cup G1 R2: RUS vs BLR": 2,
         "Basel": 4,
-        "Paris Masters": 20,
+        "Paris Masters": 21,
         "Brisbane": 9,
         "Davis Cup QLS R1: SUI vs RUS": 1,
         "Sofia": 4,
@@ -104193,7 +104199,7 @@
         "Stuttgart": 1,
         "Tour Finals": 20,
         "ATP Cup": 13,
-        "Vienna": 15,
+        "Vienna": 19,
         "Halle": 19,
         "Mallorca": 6,
         "Tokyo Olympics": 4,
@@ -104216,7 +104222,8 @@
         "Almaty": 8,
         "Monte Carlo": 1,
         "Hangzhou": 4,
-        "Shanghai": 5
+        "Shanghai": 5,
+        "ATP Finals": 4
       },
       "tourney_win_pcts": {
         "'s-Hertogenbosch": 58.82,
@@ -104247,14 +104254,14 @@
         "Tokyo": 83.33,
         "Shanghai Masters": 71.43,
         "Basel": 75.0,
-        "Paris Masters": 65.0,
+        "Paris Masters": 61.9,
         "Brisbane": 88.89,
         "Davis Cup QLS R1: SUI vs RUS": 100.0,
         "Sofia": 100.0,
         "Barcelona": 80.0,
         "Cincinnati Masters": 66.67,
         "ATP Cup": 84.62,
-        "Vienna": 80.0,
+        "Vienna": 78.95,
         "Tour Finals": 55.0,
         "Madrid Masters": 61.11,
         "Roland Garros": 50.0,
@@ -104278,7 +104285,8 @@
         "ATP Tour Finals": 33.33,
         "Almaty": 100.0,
         "Hangzhou": 100.0,
-        "Shanghai": 80.0
+        "Shanghai": 80.0,
+        "ATP Finals": 50.0
       }
     },
     {
@@ -104286,31 +104294,31 @@
       "decade": 2020,
       "active_span": "11 years (16-26)",
       "country": "CAN",
-      "matches_won": 253,
-      "matches_played": 463,
-      "win_pct": 54.64,
+      "matches_won": 254,
+      "matches_played": 466,
+      "win_pct": 54.51,
       "win_pct_category": "51% - 60%",
-      "career_total_matches": 463,
-      "career_win_pct": 54.64,
+      "career_total_matches": 466,
+      "career_win_pct": 54.51,
       "gs_titles": 0,
       "peak_ranking": 10,
       "top_5_wins": 6,
       "top_5_matches": 35,
       "top_5_win_pct": 17.14,
       "was_top_5": false,
-      "unique_opponents": 205,
+      "unique_opponents": 206,
       "surface_wins": {
-        "Hard": 191,
+        "Hard": 192,
         "Grass": 22,
         "Clay": 40
       },
       "surface_matches": {
-        "Hard": 331,
+        "Hard": 334,
         "Grass": 49,
         "Clay": 83
       },
       "surface_win_pcts": {
-        "Hard": 57.7,
+        "Hard": 57.49,
         "Grass": 44.9,
         "Clay": 48.19
       },
@@ -104320,7 +104328,7 @@
         "Queen's Club": 5,
         "US Open": 17,
         "Davis Cup WG PO: CAN vs IND": 2,
-        "Basel": 5,
+        "Basel": 6,
         "Next Gen Finals": 1,
         "Auckland": 2,
         "Australian Open": 13,
@@ -104387,8 +104395,8 @@
         "Laver Cup": 3,
         "Shanghai Masters": 6,
         "Antwerp": 1,
-        "Basel": 9,
-        "Paris Masters": 11,
+        "Basel": 11,
+        "Paris Masters": 12,
         "Next Gen Finals": 3,
         "Brisbane": 2,
         "Auckland": 6,
@@ -104461,7 +104469,7 @@
         "Queen's Club": 45.45,
         "US Open": 68.0,
         "Davis Cup WG PO: CAN vs IND": 100.0,
-        "Basel": 55.56,
+        "Basel": 54.55,
         "Next Gen Finals": 33.33,
         "Auckland": 33.33,
         "Australian Open": 59.09,
@@ -104489,7 +104497,7 @@
         "Winston Salem": 75.0,
         "Chengdu": 75.0,
         "Shanghai Masters": 33.33,
-        "Paris Masters": 54.55,
+        "Paris Masters": 50.0,
         "Davis Cup Finals RR: ITA vs CAN": 100.0,
         "Davis Cup Finals RR: USA vs CAN": 100.0,
         "Davis Cup Finals SF: RUS vs CAN": 100.0,
@@ -104757,31 +104765,31 @@
       "decade": 2020,
       "active_span": "10 years (17-26)",
       "country": "AUS",
-      "matches_won": 343,
-      "matches_played": 539,
-      "win_pct": 63.64,
+      "matches_won": 347,
+      "matches_played": 545,
+      "win_pct": 63.67,
       "win_pct_category": "61% - 70%",
-      "career_total_matches": 539,
-      "career_win_pct": 63.64,
+      "career_total_matches": 545,
+      "career_win_pct": 63.67,
       "gs_titles": 0,
       "peak_ranking": 6,
-      "top_5_wins": 9,
-      "top_5_matches": 53,
-      "top_5_win_pct": 16.98,
+      "top_5_wins": 10,
+      "top_5_matches": 55,
+      "top_5_win_pct": 18.18,
       "was_top_5": false,
-      "unique_opponents": 200,
+      "unique_opponents": 201,
       "surface_wins": {
-        "Hard": 251,
+        "Hard": 255,
         "Clay": 48,
         "Grass": 44
       },
       "surface_matches": {
-        "Hard": 381,
+        "Hard": 387,
         "Clay": 91,
         "Grass": 67
       },
       "surface_win_pcts": {
-        "Hard": 65.88,
+        "Hard": 65.89,
         "Clay": 52.75,
         "Grass": 65.67
       },
@@ -104821,7 +104829,7 @@
         "Stuttgart": 1,
         "Queen's Club": 10,
         "Eastbourne": 7,
-        "Vienna": 7,
+        "Vienna": 11,
         "Davis Cup Finals RR: AUS vs HUN": 1,
         "Davis Cup QLS R1: AUS vs HUN": 2,
         "Miami Masters": 5,
@@ -104873,7 +104881,7 @@
         "Tokyo": 7,
         "Shanghai Masters": 5,
         "Stockholm": 5,
-        "Paris Masters": 22,
+        "Paris Masters": 23,
         "Next Gen ATP Finals": 5,
         "Davis Cup QLS R1: AUS vs BIH": 1,
         "Acapulco": 15,
@@ -104899,7 +104907,7 @@
         "Barcelona": 16,
         "Stuttgart": 2,
         "Metz": 1,
-        "Vienna": 10,
+        "Vienna": 15,
         "Davis Cup Finals RR: CRO vs AUS": 1,
         "Davis Cup Finals RR: AUS vs HUN": 1,
         "Davis Cup QLS R1: AUS vs HUN": 2,
@@ -104953,7 +104961,7 @@
         "Cincinnati Masters": 53.85,
         "Zhuhai": 100.0,
         "Basel": 62.5,
-        "Paris Masters": 63.64,
+        "Paris Masters": 60.87,
         "Davis Cup Finals RR: AUS vs COL": 100.0,
         "Davis Cup Finals RR: BEL vs AUS": 100.0,
         "Davis Cup Finals QF: AUS vs CAN": 100.0,
@@ -104968,7 +104976,7 @@
         "Stuttgart": 50.0,
         "Queen's Club": 58.82,
         "Eastbourne": 77.78,
-        "Vienna": 70.0,
+        "Vienna": 73.33,
         "Davis Cup Finals RR: AUS vs HUN": 100.0,
         "Davis Cup QLS R1: AUS vs HUN": 100.0,
         "Miami Masters": 41.67,
@@ -105229,31 +105237,31 @@
       "decade": 2020,
       "active_span": "10 years (17-26)",
       "country": "NED",
-      "matches_won": 140,
-      "matches_played": 276,
+      "matches_won": 141,
+      "matches_played": 278,
       "win_pct": 50.72,
       "win_pct_category": "51% - 60%",
-      "career_total_matches": 276,
+      "career_total_matches": 278,
       "career_win_pct": 50.72,
       "gs_titles": 0,
       "peak_ranking": 23,
       "top_5_wins": 2,
-      "top_5_matches": 24,
-      "top_5_win_pct": 8.33,
+      "top_5_matches": 25,
+      "top_5_win_pct": 8.0,
       "was_top_5": false,
       "unique_opponents": 148,
       "surface_wins": {
-        "Hard": 89,
+        "Hard": 90,
         "Clay": 30,
         "Grass": 21
       },
       "surface_matches": {
-        "Hard": 175,
+        "Hard": 177,
         "Grass": 36,
         "Clay": 65
       },
       "surface_win_pcts": {
-        "Hard": 50.86,
+        "Hard": 50.85,
         "Clay": 46.15,
         "Grass": 58.33
       },
@@ -105302,7 +105310,7 @@
         "Munich": 2,
         "Rome Masters": 1,
         "Bastad": 1,
-        "Vienna": 2,
+        "Vienna": 3,
         "Canada Masters": 3,
         "Davis Cup WG1 R1: NED vs COL": 1,
         "Brussels": 5
@@ -105341,7 +105349,7 @@
         "Astana": 3,
         "Florence": 1,
         "Antwerp": 1,
-        "Vienna": 4,
+        "Vienna": 6,
         "Davis Cup Finals QF: AUS vs NED": 1,
         "Pune": 5,
         "Davis Cup QLS R1: NED vs SVK": 1,
@@ -105436,31 +105444,31 @@
       "decade": 2020,
       "active_span": "10 years (17-26)",
       "country": "ITA",
-      "matches_won": 228,
-      "matches_played": 359,
-      "win_pct": 63.51,
+      "matches_won": 232,
+      "matches_played": 365,
+      "win_pct": 63.56,
       "win_pct_category": "61% - 70%",
-      "career_total_matches": 359,
-      "career_win_pct": 63.51,
+      "career_total_matches": 365,
+      "career_win_pct": 63.56,
       "gs_titles": 0,
       "peak_ranking": 6,
       "top_5_wins": 6,
-      "top_5_matches": 26,
-      "top_5_win_pct": 23.08,
+      "top_5_matches": 27,
+      "top_5_win_pct": 22.22,
       "was_top_5": false,
-      "unique_opponents": 173,
+      "unique_opponents": 175,
       "surface_wins": {
-        "Hard": 108,
+        "Hard": 112,
         "Clay": 76,
         "Grass": 44
       },
       "surface_matches": {
         "Clay": 109,
-        "Hard": 193,
+        "Hard": 199,
         "Grass": 57
       },
       "surface_win_pcts": {
-        "Hard": 55.96,
+        "Hard": 56.28,
         "Clay": 69.72,
         "Grass": 77.19
       },
@@ -105486,7 +105494,7 @@
         "Halle": 4,
         "US Open": 19,
         "Shanghai Masters": 5,
-        "Vienna": 9,
+        "Vienna": 11,
         "Tour Finals": 1,
         "Australian Open": 10,
         "Cincinnati Masters": 3,
@@ -105522,7 +105530,8 @@
         "Davis Cup Finals F: ITA vs ESP": 1,
         "Buenos Aires": 1,
         "Monte Carlo": 2,
-        "Shanghai": 1
+        "Shanghai": 1,
+        "Paris Masters": 2
       },
       "tourney_matches": {
         "Rome Masters": 15,
@@ -105556,8 +105565,8 @@
         "Stuttgart": 15,
         "Cincinnati Masters": 10,
         "Shanghai Masters": 7,
-        "Vienna": 13,
-        "Paris Masters": 3,
+        "Vienna": 16,
+        "Paris Masters": 6,
         "Tour Finals": 4,
         "Davis Cup Finals RR: ITA vs CAN": 1,
         "Davis Cup Finals RR: USA vs ITA": 1,
@@ -105617,7 +105626,7 @@
         "Halle": 57.14,
         "US Open": 70.37,
         "Shanghai Masters": 71.43,
-        "Vienna": 69.23,
+        "Vienna": 68.75,
         "Tour Finals": 25.0,
         "Australian Open": 58.82,
         "Cincinnati Masters": 30.0,
@@ -105653,7 +105662,8 @@
         "Davis Cup Finals F: ITA vs ESP": 100.0,
         "Buenos Aires": 50.0,
         "Monte Carlo": 66.67,
-        "Shanghai": 50.0
+        "Shanghai": 50.0,
+        "Paris Masters": 33.33
       }
     },
     {
@@ -105661,32 +105671,32 @@
       "decade": 2020,
       "active_span": "10 years (17-26)",
       "country": "GBR",
-      "matches_won": 261,
-      "matches_played": 460,
-      "win_pct": 56.74,
+      "matches_won": 264,
+      "matches_played": 466,
+      "win_pct": 56.65,
       "win_pct_category": "51% - 60%",
-      "career_total_matches": 460,
-      "career_win_pct": 56.74,
+      "career_total_matches": 466,
+      "career_win_pct": 56.65,
       "gs_titles": 0,
       "peak_ranking": 8,
       "top_5_wins": 7,
-      "top_5_matches": 29,
-      "top_5_win_pct": 24.14,
+      "top_5_matches": 31,
+      "top_5_win_pct": 22.58,
       "was_top_5": false,
       "unique_opponents": 216,
       "surface_wins": {
         "Grass": 26,
-        "Hard": 160,
+        "Hard": 163,
         "Clay": 75
       },
       "surface_matches": {
         "Grass": 50,
-        "Hard": 286,
+        "Hard": 292,
         "Clay": 124
       },
       "surface_win_pcts": {
         "Grass": 52.0,
-        "Hard": 55.94,
+        "Hard": 55.82,
         "Clay": 60.48
       },
       "tourney_wins": {
@@ -105725,15 +105735,15 @@
         "Washington": 3,
         "San Diego": 4,
         "Indian Wells Masters": 18,
-        "Vienna": 4,
-        "Paris Masters": 5,
+        "Vienna": 5,
+        "Paris Masters": 6,
         "Davis Cup Finals RR: FRA vs GBR": 1,
         "Davis Cup Finals RR: GBR vs CZE": 1,
         "Madrid Masters": 8,
         "Cincinnati Masters": 5,
         "Davis Cup Finals RR: USA vs GBR": 1,
         "Seoul": 1,
-        "Stockholm": 1,
+        "Stockholm": 2,
         "United Cup": 4,
         "Davis Cup QLS R1: GBR vs COL": 2,
         "Buenos Aires": 3,
@@ -105765,7 +105775,7 @@
         "Davis Cup WG PO: GBR vs UZB": 2,
         "Shenzhen": 3,
         "Antwerp": 5,
-        "Vienna": 10,
+        "Vienna": 12,
         "Auckland": 15,
         "Australian Open": 17,
         "Cordoba": 1,
@@ -105779,7 +105789,7 @@
         "Zhuhai": 4,
         "Beijing": 4,
         "Shanghai Masters": 3,
-        "Paris Masters": 9,
+        "Paris Masters": 11,
         "ATP Cup": 7,
         "New York": 2,
         "Cincinnati Masters": 10,
@@ -105800,7 +105810,7 @@
         "Davis Cup Finals RR: GBR vs KAZ": 1,
         "Laver Cup": 1,
         "Seoul": 2,
-        "Stockholm": 3,
+        "Stockholm": 5,
         "United Cup": 5,
         "Davis Cup QLS R1: GBR vs COL": 2,
         "Buenos Aires": 5,
@@ -105855,15 +105865,15 @@
         "Washington": 60.0,
         "San Diego": 80.0,
         "Indian Wells Masters": 72.0,
-        "Vienna": 40.0,
-        "Paris Masters": 55.56,
+        "Vienna": 41.67,
+        "Paris Masters": 54.55,
         "Davis Cup Finals RR: FRA vs GBR": 100.0,
         "Davis Cup Finals RR: GBR vs CZE": 100.0,
         "Madrid Masters": 61.54,
         "Cincinnati Masters": 50.0,
         "Davis Cup Finals RR: USA vs GBR": 100.0,
         "Seoul": 50.0,
-        "Stockholm": 33.33,
+        "Stockholm": 40.0,
         "United Cup": 80.0,
         "Davis Cup QLS R1: GBR vs COL": 100.0,
         "Buenos Aires": 60.0,
@@ -106688,12 +106698,12 @@
       "decade": 2020,
       "active_span": "9 years (18-26)",
       "country": "SRB",
-      "matches_won": 185,
-      "matches_played": 382,
-      "win_pct": 48.43,
+      "matches_won": 186,
+      "matches_played": 384,
+      "win_pct": 48.44,
       "win_pct_category": "41% - 50%",
-      "career_total_matches": 382,
-      "career_win_pct": 48.43,
+      "career_total_matches": 384,
+      "career_win_pct": 48.44,
       "gs_titles": 0,
       "peak_ranking": 27,
       "top_5_wins": 1,
@@ -106702,17 +106712,17 @@
       "was_top_5": false,
       "unique_opponents": 178,
       "surface_wins": {
-        "Hard": 122,
+        "Hard": 123,
         "Clay": 44,
         "Grass": 19
       },
       "surface_matches": {
-        "Hard": 246,
+        "Hard": 248,
         "Clay": 94,
         "Grass": 42
       },
       "surface_win_pcts": {
-        "Hard": 49.59,
+        "Hard": 49.6,
         "Clay": 46.81,
         "Grass": 45.24
       },
@@ -106768,7 +106778,7 @@
         "Gstaad": 3,
         "Canada Masters": 3,
         "Chengdu": 2,
-        "Stockholm": 6,
+        "Stockholm": 7,
         "Davis Cup Finals QF: SRB vs GBR": 1,
         "Davis Cup Finals SF: ITA vs SRB": 1,
         "Hong Kong": 2,
@@ -106856,7 +106866,7 @@
         "Gstaad": 5,
         "Hamburg": 1,
         "Chengdu": 4,
-        "Stockholm": 9,
+        "Stockholm": 11,
         "Davis Cup Finals QF: SRB vs GBR": 1,
         "Davis Cup Finals SF: ITA vs SRB": 1,
         "Hong Kong": 5,
@@ -106929,7 +106939,7 @@
         "Gstaad": 60.0,
         "Canada Masters": 33.33,
         "Chengdu": 50.0,
-        "Stockholm": 66.67,
+        "Stockholm": 63.64,
         "Davis Cup Finals QF: SRB vs GBR": 100.0,
         "Davis Cup Finals SF: ITA vs SRB": 100.0,
         "Hong Kong": 40.0,
@@ -106955,31 +106965,31 @@
       "decade": 2020,
       "active_span": "9 years (18-26)",
       "country": "DEN",
-      "matches_won": 172,
-      "matches_played": 276,
-      "win_pct": 62.32,
+      "matches_won": 176,
+      "matches_played": 283,
+      "win_pct": 62.19,
       "win_pct_category": "61% - 70%",
-      "career_total_matches": 276,
-      "career_win_pct": 62.32,
+      "career_total_matches": 283,
+      "career_win_pct": 62.19,
       "gs_titles": 0,
       "peak_ranking": 4,
       "top_5_wins": 8,
       "top_5_matches": 22,
       "top_5_win_pct": 36.36,
       "was_top_5": true,
-      "unique_opponents": 137,
+      "unique_opponents": 139,
       "surface_wins": {
-        "Hard": 103,
+        "Hard": 107,
         "Clay": 57,
         "Grass": 12
       },
       "surface_matches": {
-        "Hard": 164,
+        "Hard": 171,
         "Clay": 91,
         "Grass": 21
       },
       "surface_win_pcts": {
-        "Hard": 62.8,
+        "Hard": 62.57,
         "Clay": 62.64,
         "Grass": 57.14
       },
@@ -107003,8 +107013,8 @@
         "Canada Masters": 5,
         "US Open": 2,
         "Sofia": 4,
-        "Stockholm": 7,
-        "Basel": 10,
+        "Stockholm": 9,
+        "Basel": 12,
         "Paris Masters": 12,
         "Australian Open": 7,
         "Davis Cup WG1 PO: IND vs DEN": 2,
@@ -107060,9 +107070,9 @@
         "Canada Masters": 9,
         "Cincinnati Masters": 7,
         "Sofia": 5,
-        "Stockholm": 9,
-        "Basel": 13,
-        "Paris Masters": 14,
+        "Stockholm": 12,
+        "Basel": 16,
+        "Paris Masters": 15,
         "Davis Cup WG1 PO: IND vs DEN": 2,
         "Montpellier": 6,
         "Rotterdam": 6,
@@ -107103,9 +107113,9 @@
         "Canada Masters": 55.56,
         "US Open": 33.33,
         "Sofia": 80.0,
-        "Stockholm": 77.78,
-        "Basel": 76.92,
-        "Paris Masters": 85.71,
+        "Stockholm": 75.0,
+        "Basel": 75.0,
+        "Paris Masters": 80.0,
         "Australian Open": 63.64,
         "Davis Cup WG1 PO: IND vs DEN": 100.0,
         "Montpellier": 66.67,
@@ -107134,31 +107144,31 @@
       "decade": 2020,
       "active_span": "9 years (18-26)",
       "country": "FRA",
-      "matches_won": 192,
-      "matches_played": 360,
-      "win_pct": 53.33,
+      "matches_won": 195,
+      "matches_played": 366,
+      "win_pct": 53.28,
       "win_pct_category": "51% - 60%",
-      "career_total_matches": 360,
-      "career_win_pct": 53.33,
+      "career_total_matches": 366,
+      "career_win_pct": 53.28,
       "gs_titles": 0,
       "peak_ranking": 13,
       "top_5_wins": 6,
       "top_5_matches": 14,
       "top_5_win_pct": 42.86,
       "was_top_5": false,
-      "unique_opponents": 177,
+      "unique_opponents": 180,
       "surface_wins": {
-        "Hard": 134,
+        "Hard": 137,
         "Clay": 21,
         "Grass": 37
       },
       "surface_matches": {
-        "Hard": 234,
+        "Hard": 240,
         "Clay": 61,
         "Grass": 65
       },
       "surface_win_pcts": {
-        "Hard": 57.26,
+        "Hard": 57.08,
         "Clay": 34.43,
         "Grass": 56.92
       },
@@ -107181,7 +107191,7 @@
         "Rome Masters": 3,
         "Hamburg": 4,
         "St. Petersburg": 1,
-        "Paris Masters": 9,
+        "Paris Masters": 10,
         "Australian Open": 8,
         "Montpellier": 3,
         "Miami Masters": 6,
@@ -107217,7 +107227,7 @@
         "Davis Cup QLS R1: FRA vs BRA": 1,
         "Munich": 1,
         "Eastbourne": 6,
-        "Stockholm": 3,
+        "Stockholm": 5,
         "Adelaide": 4,
         "Rotterdam": 3,
         "Monte Carlo": 1,
@@ -107226,7 +107236,7 @@
       "tourney_matches": {
         "US Open": 10,
         "Metz": 9,
-        "Paris Masters": 14,
+        "Paris Masters": 16,
         "Brisbane": 4,
         "Auckland": 8,
         "Australian Open": 16,
@@ -107267,7 +107277,7 @@
         "Barcelona": 3,
         "Eastbourne": 9,
         "Sofia": 2,
-        "Basel": 12,
+        "Basel": 13,
         "Davis Cup QLS R1: FRA vs HUN": 2,
         "Queen's Club": 6,
         "Washington": 5,
@@ -107284,7 +107294,7 @@
         "Tokyo": 7,
         "United Cup": 2,
         "Davis Cup QLS R1: FRA vs BRA": 1,
-        "Stockholm": 4,
+        "Stockholm": 7,
         "Adelaide": 5,
         "Monte Carlo": 2,
         "Shanghai": 1
@@ -107308,7 +107318,7 @@
         "Rome Masters": 37.5,
         "Hamburg": 66.67,
         "St. Petersburg": 50.0,
-        "Paris Masters": 64.29,
+        "Paris Masters": 62.5,
         "Australian Open": 50.0,
         "Montpellier": 33.33,
         "Miami Masters": 46.15,
@@ -107321,7 +107331,7 @@
         "ATP Cup": 33.33,
         "Barcelona": 33.33,
         "Sofia": 50.0,
-        "Basel": 66.67,
+        "Basel": 61.54,
         "Davis Cup QLS R1: FRA vs HUN": 100.0,
         "Indian Wells Masters": 40.0,
         "Roland Garros": 27.27,
@@ -107344,7 +107354,7 @@
         "Davis Cup QLS R1: FRA vs BRA": 100.0,
         "Munich": 25.0,
         "Eastbourne": 66.67,
-        "Stockholm": 75.0,
+        "Stockholm": 71.43,
         "Adelaide": 80.0,
         "Rotterdam": 42.86,
         "Monte Carlo": 50.0,
@@ -107356,31 +107366,31 @@
       "decade": 2020,
       "active_span": "8 years (19-26)",
       "country": "CZE",
-      "matches_won": 147,
-      "matches_played": 253,
-      "win_pct": 58.1,
+      "matches_won": 151,
+      "matches_played": 259,
+      "win_pct": 58.3,
       "win_pct_category": "51% - 60%",
-      "career_total_matches": 253,
-      "career_win_pct": 58.1,
+      "career_total_matches": 259,
+      "career_win_pct": 58.3,
       "gs_titles": 0,
       "peak_ranking": 12,
       "top_5_wins": 7,
       "top_5_matches": 23,
       "top_5_win_pct": 30.43,
       "was_top_5": false,
-      "unique_opponents": 135,
+      "unique_opponents": 137,
       "surface_wins": {
-        "Hard": 102,
+        "Hard": 106,
         "Clay": 27,
         "Grass": 18
       },
       "surface_matches": {
-        "Hard": 173,
+        "Hard": 179,
         "Clay": 51,
         "Grass": 29
       },
       "surface_win_pcts": {
-        "Hard": 58.96,
+        "Hard": 59.22,
         "Clay": 52.94,
         "Grass": 62.07
       },
@@ -107434,7 +107444,8 @@
         "Rome Masters": 1,
         "Davis Cup QLS R2: CZE vs USA": 2,
         "Tokyo": 4,
-        "Shanghai": 1
+        "Shanghai": 1,
+        "Basel": 4
       },
       "tourney_matches": {
         "Davis Cup QLS R1: CZE vs NED": 1,
@@ -107478,7 +107489,7 @@
         "Astana": 2,
         "Shanghai Masters": 3,
         "Vienna": 2,
-        "Paris Masters": 3,
+        "Paris Masters": 4,
         "Davis Cup Finals QF: CZE vs AUS": 1,
         "Adelaide": 5,
         "Davis Cup QLS R1: CZE vs ISR": 1,
@@ -107487,7 +107498,7 @@
         "Davis Cup Finals RR: CZE vs FRA": 1,
         "Beijing": 3,
         "Antwerp": 5,
-        "Basel": 2,
+        "Basel": 7,
         "Brisbane": 7,
         "Davis Cup QLS R1: CZE vs KOR": 1,
         "Hamburg": 3,
@@ -107552,7 +107563,8 @@
         "Rome Masters": 25.0,
         "Davis Cup QLS R2: CZE vs USA": 100.0,
         "Tokyo": 80.0,
-        "Shanghai": 50.0
+        "Shanghai": 50.0,
+        "Basel": 57.14
       }
     },
     {
@@ -107561,11 +107573,11 @@
       "active_span": "8 years (19-26)",
       "country": "ARG",
       "matches_won": 175,
-      "matches_played": 307,
-      "win_pct": 57.0,
+      "matches_played": 309,
+      "win_pct": 56.63,
       "win_pct_category": "51% - 60%",
-      "career_total_matches": 307,
-      "career_win_pct": 57.0,
+      "career_total_matches": 309,
+      "career_win_pct": 56.63,
       "gs_titles": 0,
       "peak_ranking": 18,
       "top_5_wins": 5,
@@ -107580,12 +107592,12 @@
       },
       "surface_matches": {
         "Clay": 152,
-        "Hard": 132,
+        "Hard": 134,
         "Grass": 23
       },
       "surface_win_pcts": {
         "Clay": 61.18,
-        "Hard": 53.03,
+        "Hard": 52.24,
         "Grass": 52.17
       },
       "tourney_wins": {
@@ -107662,8 +107674,8 @@
         "Astana": 1,
         "Gijon": 2,
         "Antwerp": 2,
-        "Vienna": 5,
-        "Paris Masters": 10,
+        "Vienna": 6,
+        "Paris Masters": 11,
         "United Cup": 2,
         "Australian Open": 12,
         "Davis Cup QLS R1: ARG vs FIN": 1,
@@ -107714,7 +107726,7 @@
         "Hamburg": 54.55,
         "Gijon": 50.0,
         "Antwerp": 50.0,
-        "Vienna": 40.0,
+        "Vienna": 33.33,
         "Australian Open": 66.67,
         "Davis Cup QLS R1: ARG vs FIN": 100.0,
         "Rio De Janeiro": 66.67,
@@ -107730,7 +107742,7 @@
         "Davis Cup WG1 R1: ARG vs LTU": 100.0,
         "Laver Cup": 50.0,
         "Shanghai Masters": 50.0,
-        "Paris Masters": 60.0,
+        "Paris Masters": 54.55,
         "Davis Cup QLS R1: ARG vs KAZ": 50.0,
         "Bucharest": 50.0,
         "Madrid Masters": 69.23,
@@ -107766,8 +107778,8 @@
       "gs_titles": 0,
       "peak_ranking": 14,
       "top_5_wins": 6,
-      "top_5_matches": 22,
-      "top_5_win_pct": 27.27,
+      "top_5_matches": 23,
+      "top_5_win_pct": 26.09,
       "was_top_5": false,
       "unique_opponents": 160,
       "surface_wins": {
@@ -108157,11 +108169,11 @@
       "active_span": "8 years (19-26)",
       "country": "NED",
       "matches_won": 135,
-      "matches_played": 267,
-      "win_pct": 50.56,
+      "matches_played": 269,
+      "win_pct": 50.19,
       "win_pct_category": "51% - 60%",
-      "career_total_matches": 267,
-      "career_win_pct": 50.56,
+      "career_total_matches": 269,
+      "career_win_pct": 50.19,
       "gs_titles": 0,
       "peak_ranking": 22,
       "top_5_wins": 2,
@@ -108175,12 +108187,12 @@
         "Grass": 12
       },
       "surface_matches": {
-        "Hard": 175,
+        "Hard": 177,
         "Clay": 66,
         "Grass": 26
       },
       "surface_win_pcts": {
-        "Hard": 50.86,
+        "Hard": 50.28,
         "Clay": 51.52,
         "Grass": 46.15
       },
@@ -108273,8 +108285,8 @@
         "Davis Cup Finals RR: USA vs NED": 1,
         "Tel Aviv": 2,
         "Astana": 3,
-        "Basel": 8,
-        "Paris Masters": 4,
+        "Basel": 9,
+        "Paris Masters": 5,
         "Davis Cup Finals QF: AUS vs NED": 1,
         "Pune": 3,
         "Dubai": 5,
@@ -108339,7 +108351,7 @@
         "Davis Cup Finals RR: USA vs NED": 100.0,
         "Tel Aviv": 50.0,
         "Astana": 33.33,
-        "Basel": 50.0,
+        "Basel": 44.44,
         "Pune": 66.67,
         "Dubai": 60.0,
         "Miami Masters": 50.0,
@@ -108347,7 +108359,7 @@
         "Davis Cup Finals RR: NED vs USA": 100.0,
         "Davis Cup Finals RR: CRO vs NED": 100.0,
         "Shanghai Masters": 50.0,
-        "Paris Masters": 50.0,
+        "Paris Masters": 40.0,
         "Davis Cup Finals QF: ITA vs NED": 100.0,
         "Hong Kong": 50.0,
         "Auckland": 50.0,
@@ -108370,12 +108382,12 @@
       "decade": 2020,
       "active_span": "7 years (20-26)",
       "country": "CHI",
-      "matches_won": 93,
-      "matches_played": 187,
-      "win_pct": 49.73,
+      "matches_won": 95,
+      "matches_played": 192,
+      "win_pct": 49.48,
       "win_pct_category": "41% - 50%",
-      "career_total_matches": 187,
-      "career_win_pct": 49.73,
+      "career_total_matches": 192,
+      "career_win_pct": 49.48,
       "gs_titles": 0,
       "peak_ranking": 19,
       "top_5_wins": 2,
@@ -108384,17 +108396,17 @@
       "was_top_5": false,
       "unique_opponents": 129,
       "surface_wins": {
-        "Hard": 40,
+        "Hard": 42,
         "Clay": 45,
         "Grass": 8
       },
       "surface_matches": {
-        "Hard": 88,
+        "Hard": 93,
         "Clay": 82,
         "Grass": 17
       },
       "surface_win_pcts": {
-        "Hard": 45.45,
+        "Hard": 45.16,
         "Clay": 54.88,
         "Grass": 47.06
       },
@@ -108437,7 +108449,8 @@
         "Bastad": 2,
         "Washington": 3,
         "Cincinnati Masters": 1,
-        "Tokyo": 1
+        "Tokyo": 1,
+        "Stockholm": 2
       },
       "tourney_matches": {
         "Australian Open": 6,
@@ -108481,8 +108494,8 @@
         "Tokyo": 3,
         "Shanghai Masters": 2,
         "Almaty": 2,
-        "Basel": 2,
-        "Paris Masters": 2,
+        "Basel": 3,
+        "Paris Masters": 3,
         "Brisbane": 1,
         "Rio de Janeiro": 6,
         "Chengdu": 2,
@@ -108495,7 +108508,8 @@
         "Estoril": 1,
         "Washington": 4,
         "Davis Cup QLS R2: CHI vs ESP": 1,
-        "Shanghai": 1
+        "Shanghai": 1,
+        "Stockholm": 3
       },
       "tourney_win_pcts": {
         "Australian Open": 16.67,
@@ -108524,8 +108538,8 @@
         "Canada Masters": 50.0,
         "Shanghai Masters": 50.0,
         "Almaty": 50.0,
-        "Basel": 50.0,
-        "Paris Masters": 50.0,
+        "Basel": 33.33,
+        "Paris Masters": 33.33,
         "Roland Garros": 57.14,
         "Chengdu": 50.0,
         "Athens": 50.0,
@@ -108536,7 +108550,8 @@
         "Bastad": 66.67,
         "Washington": 75.0,
         "Cincinnati Masters": 33.33,
-        "Tokyo": 33.33
+        "Tokyo": 33.33,
+        "Stockholm": 66.67
       }
     },
     {
@@ -108545,11 +108560,11 @@
       "active_span": "7 years (20-26)",
       "country": "USA",
       "matches_won": 159,
-      "matches_played": 284,
-      "win_pct": 55.99,
+      "matches_played": 286,
+      "win_pct": 55.59,
       "win_pct_category": "51% - 60%",
-      "career_total_matches": 284,
-      "career_win_pct": 55.99,
+      "career_total_matches": 286,
+      "career_win_pct": 55.59,
       "gs_titles": 0,
       "peak_ranking": 16,
       "top_5_wins": 1,
@@ -108563,12 +108578,12 @@
         "Grass": 24
       },
       "surface_matches": {
-        "Hard": 197,
+        "Hard": 199,
         "Grass": 41,
         "Clay": 46
       },
       "surface_win_pcts": {
-        "Hard": 57.36,
+        "Hard": 56.78,
         "Clay": 47.83,
         "Grass": 58.54
       },
@@ -108645,7 +108660,7 @@
         "Tokyo": 5,
         "Florence": 3,
         "Basel": 2,
-        "Paris Masters": 3,
+        "Paris Masters": 4,
         "Adelaide-2": 1,
         "Lyon": 7,
         "Halle": 2,
@@ -108662,7 +108677,7 @@
         "Davis Cup Finals RR: USA vs SVK": 1,
         "Hangzhou": 3,
         "Stockholm": 1,
-        "Vienna": 4,
+        "Vienna": 5,
         "Belgrade": 1,
         "Hong Kong": 1,
         "Adelaide": 2,
@@ -108710,7 +108725,7 @@
         "Davis Cup Finals RR: USA vs CHI": 100.0,
         "Davis Cup Finals RR: USA vs SVK": 100.0,
         "Hangzhou": 66.67,
-        "Vienna": 50.0,
+        "Vienna": 40.0,
         "Adelaide": 50.0,
         "Madrid Masters": 40.0,
         "Rome Masters": 28.57,
@@ -108726,32 +108741,32 @@
       "decade": 2020,
       "active_span": "7 years (20-26)",
       "country": "ESP",
-      "matches_won": 298,
-      "matches_played": 368,
-      "win_pct": 80.98,
+      "matches_won": 313,
+      "matches_played": 383,
+      "win_pct": 81.72,
       "win_pct_category": "Above 70%",
-      "career_total_matches": 368,
-      "career_win_pct": 80.98,
+      "career_total_matches": 383,
+      "career_win_pct": 81.72,
       "gs_titles": 7,
       "peak_ranking": 1,
-      "top_5_wins": 29,
-      "top_5_matches": 43,
-      "top_5_win_pct": 67.44,
+      "top_5_wins": 34,
+      "top_5_matches": 48,
+      "top_5_win_pct": 70.83,
       "was_top_5": true,
       "unique_opponents": 138,
       "surface_wins": {
         "Clay": 108,
-        "Hard": 155,
+        "Hard": 170,
         "Grass": 35
       },
       "surface_matches": {
         "Clay": 129,
-        "Hard": 200,
+        "Hard": 215,
         "Grass": 39
       },
       "surface_win_pcts": {
         "Clay": 83.72,
-        "Hard": 77.5,
+        "Hard": 79.07,
         "Grass": 89.74
       },
       "tourney_wins": {
@@ -108765,8 +108780,8 @@
         "Umag": 8,
         "Winston-Salem": 3,
         "US Open": 22,
-        "Vienna": 3,
-        "Paris Masters": 5,
+        "Vienna": 8,
+        "Paris Masters": 10,
         "NextGen Finals": 5,
         "Rio de Janeiro": 5,
         "Davis Cup QLS R1: ESP vs ROU": 1,
@@ -108794,7 +108809,7 @@
         "Doha": 7,
         "Monte Carlo Masters": 5,
         "Tokyo": 6,
-        "ATP Finals": 4,
+        "ATP Finals": 9,
         "Monte Carlo": 4,
         "Shanghai": 1
       },
@@ -108816,8 +108831,8 @@
         "Winston-Salem": 4,
         "US Open": 26,
         "Indian Wells Masters": 28,
-        "Vienna": 4,
-        "Paris Masters": 10,
+        "Vienna": 9,
+        "Paris Masters": 15,
         "NextGen Finals": 5,
         "Rio de Janeiro": 5,
         "Davis Cup QLS R1: ESP vs ROU": 1,
@@ -108843,7 +108858,7 @@
         "Rotterdam": 5,
         "Doha": 8,
         "Tokyo": 6,
-        "ATP Finals": 5,
+        "ATP Finals": 10,
         "Monte Carlo": 5,
         "Shanghai": 2
       },
@@ -108858,8 +108873,8 @@
         "Umag": 88.89,
         "Winston-Salem": 75.0,
         "US Open": 84.62,
-        "Vienna": 75.0,
-        "Paris Masters": 50.0,
+        "Vienna": 88.89,
+        "Paris Masters": 66.67,
         "NextGen Finals": 100.0,
         "Rio de Janeiro": 100.0,
         "Davis Cup QLS R1: ESP vs ROU": 100.0,
@@ -108887,7 +108902,7 @@
         "Doha": 87.5,
         "Monte Carlo Masters": 83.33,
         "Tokyo": 100.0,
-        "ATP Finals": 80.0,
+        "ATP Finals": 90.0,
         "Monte Carlo": 80.0,
         "Shanghai": 50.0
       }
@@ -108897,32 +108912,32 @@
       "decade": 2020,
       "active_span": "7 years (20-26)",
       "country": "ITA",
-      "matches_won": 193,
-      "matches_played": 335,
-      "win_pct": 57.61,
+      "matches_won": 198,
+      "matches_played": 343,
+      "win_pct": 57.73,
       "win_pct_category": "51% - 60%",
-      "career_total_matches": 335,
-      "career_win_pct": 57.61,
+      "career_total_matches": 343,
+      "career_win_pct": 57.73,
       "gs_titles": 0,
       "peak_ranking": 5,
-      "top_5_wins": 5,
-      "top_5_matches": 31,
-      "top_5_win_pct": 16.13,
+      "top_5_wins": 6,
+      "top_5_matches": 32,
+      "top_5_win_pct": 18.75,
       "was_top_5": true,
-      "unique_opponents": 163,
+      "unique_opponents": 165,
       "surface_wins": {
         "Clay": 84,
-        "Hard": 91,
+        "Hard": 96,
         "Grass": 18
       },
       "surface_matches": {
-        "Hard": 177,
+        "Hard": 185,
         "Clay": 129,
         "Grass": 29
       },
       "surface_win_pcts": {
         "Clay": 65.12,
-        "Hard": 51.41,
+        "Hard": 51.89,
         "Grass": 62.07
       },
       "tourney_wins": {
@@ -108938,7 +108953,7 @@
         "US Open": 6,
         "Nur-Sultan": 1,
         "Antwerp": 1,
-        "Paris Masters": 4,
+        "Paris Masters": 6,
         "NextGen Finals": 2,
         "Pune": 1,
         "Rotterdam": 2,
@@ -108968,11 +108983,12 @@
         "Australian Open": 7,
         "Marseille": 1,
         "Paris Olympics": 5,
-        "Vienna": 6,
+        "Vienna": 7,
         "Brussels": 1,
         "Athens": 3,
         "ATP Finals": 1,
-        "Washington": 2
+        "Washington": 2,
+        "Stockholm": 2
       },
       "tourney_matches": {
         "Dubai": 3,
@@ -108995,8 +109011,8 @@
         "Sofia": 5,
         "Indian Wells Masters": 9,
         "Antwerp": 2,
-        "Vienna": 10,
-        "Paris Masters": 9,
+        "Vienna": 12,
+        "Paris Masters": 12,
         "NextGen Finals": 6,
         "Adelaide-1": 1,
         "Australian Open": 12,
@@ -109039,7 +109055,8 @@
         "Athens": 4,
         "ATP Finals": 3,
         "Monte Carlo": 1,
-        "Shanghai": 1
+        "Shanghai": 1,
+        "Stockholm": 3
       },
       "tourney_win_pcts": {
         "Rome Masters": 64.71,
@@ -109054,7 +109071,7 @@
         "US Open": 54.55,
         "Nur-Sultan": 50.0,
         "Antwerp": 50.0,
-        "Paris Masters": 44.44,
+        "Paris Masters": 50.0,
         "NextGen Finals": 33.33,
         "Pune": 50.0,
         "Rotterdam": 50.0,
@@ -109084,11 +109101,12 @@
         "Australian Open": 58.33,
         "Marseille": 50.0,
         "Paris Olympics": 83.33,
-        "Vienna": 60.0,
+        "Vienna": 58.33,
         "Brussels": 50.0,
         "Athens": 75.0,
         "ATP Finals": 33.33,
-        "Washington": 50.0
+        "Washington": 50.0,
+        "Stockholm": 66.67
       }
     },
     {
@@ -109096,31 +109114,31 @@
       "decade": 2020,
       "active_span": "7 years (20-26)",
       "country": "FRA",
-      "matches_won": 108,
-      "matches_played": 238,
-      "win_pct": 45.38,
+      "matches_won": 110,
+      "matches_played": 243,
+      "win_pct": 45.27,
       "win_pct_category": "41% - 50%",
-      "career_total_matches": 238,
-      "career_win_pct": 45.38,
+      "career_total_matches": 243,
+      "career_win_pct": 45.27,
       "gs_titles": 0,
       "peak_ranking": 24,
       "top_5_wins": 1,
-      "top_5_matches": 11,
-      "top_5_win_pct": 9.09,
+      "top_5_matches": 12,
+      "top_5_win_pct": 8.33,
       "was_top_5": false,
-      "unique_opponents": 139,
+      "unique_opponents": 140,
       "surface_wins": {
-        "Hard": 61,
+        "Hard": 63,
         "Clay": 32,
         "Grass": 15
       },
       "surface_matches": {
         "Clay": 68,
-        "Hard": 136,
+        "Hard": 141,
         "Grass": 34
       },
       "surface_win_pcts": {
-        "Hard": 44.85,
+        "Hard": 44.68,
         "Clay": 47.06,
         "Grass": 44.12
       },
@@ -109160,7 +109178,7 @@
         "Canada Masters": 4,
         "Winston-Salem": 1,
         "Shanghai Masters": 1,
-        "Paris Masters": 3,
+        "Paris Masters": 5,
         "Delray Beach": 1,
         "Madrid Masters": 2,
         "Geneva": 3,
@@ -109187,8 +109205,8 @@
         "US Open": 12,
         "Metz": 5,
         "Antwerp": 6,
-        "Paris Masters": 7,
-        "Stockholm": 3,
+        "Paris Masters": 10,
+        "Stockholm": 4,
         "Davis Cup Finals RR: FRA vs GBR": 1,
         "ATP Cup": 3,
         "Adelaide-2": 6,
@@ -109203,7 +109221,7 @@
         "Canada Masters": 8,
         "Tel Aviv": 3,
         "Gijon": 4,
-        "Basel": 3,
+        "Basel": 4,
         "United Cup": 4,
         "Montpellier": 4,
         "Rome Masters": 4,
@@ -109249,7 +109267,7 @@
         "Kitzbuhel": 66.67,
         "US Open": 58.33,
         "Antwerp": 50.0,
-        "Stockholm": 66.67,
+        "Stockholm": 50.0,
         "ATP Cup": 33.33,
         "Adelaide-2": 66.67,
         "Australian Open": 16.67,
@@ -109260,7 +109278,7 @@
         "Metz": 40.0,
         "Tel Aviv": 66.67,
         "Gijon": 75.0,
-        "Basel": 66.67,
+        "Basel": 50.0,
         "United Cup": 50.0,
         "Montpellier": 50.0,
         "Rome Masters": 25.0,
@@ -109275,7 +109293,7 @@
         "Canada Masters": 50.0,
         "Winston-Salem": 25.0,
         "Shanghai Masters": 33.33,
-        "Paris Masters": 42.86,
+        "Paris Masters": 50.0,
         "Delray Beach": 50.0,
         "Madrid Masters": 40.0,
         "Geneva": 60.0,
@@ -109293,31 +109311,31 @@
       "decade": 2020,
       "active_span": "7 years (20-26)",
       "country": "CZE",
-      "matches_won": 85,
-      "matches_played": 159,
-      "win_pct": 53.46,
+      "matches_won": 86,
+      "matches_played": 163,
+      "win_pct": 52.76,
       "win_pct_category": "51% - 60%",
-      "career_total_matches": 159,
-      "career_win_pct": 53.46,
+      "career_total_matches": 163,
+      "career_win_pct": 52.76,
       "gs_titles": 0,
       "peak_ranking": 20,
       "top_5_wins": 3,
       "top_5_matches": 16,
       "top_5_win_pct": 18.75,
       "was_top_5": false,
-      "unique_opponents": 99,
+      "unique_opponents": 101,
       "surface_wins": {
-        "Hard": 60,
+        "Hard": 61,
         "Clay": 21,
         "Grass": 4
       },
       "surface_matches": {
         "Clay": 41,
-        "Hard": 109,
+        "Hard": 113,
         "Grass": 9
       },
       "surface_win_pcts": {
-        "Hard": 55.05,
+        "Hard": 53.98,
         "Clay": 51.22,
         "Grass": 44.44
       },
@@ -109357,7 +109375,8 @@
         "Halle": 2,
         "Adelaide": 5,
         "Monte Carlo": 2,
-        "Shanghai": 1
+        "Shanghai": 1,
+        "Paris Masters": 1
       },
       "tourney_matches": {
         "Roland Garros": 7,
@@ -109379,8 +109398,8 @@
         "Wimbledon": 5,
         "Davis Cup Finals RR: ESP vs CZE": 1,
         "Davis Cup Finals RR: CZE vs KOR": 1,
-        "Stockholm": 2,
-        "Vienna": 6,
+        "Stockholm": 3,
+        "Vienna": 7,
         "Davis Cup Finals QF: CZE vs AUS": 1,
         "Brisbane": 3,
         "Miami Masters": 10,
@@ -109397,7 +109416,7 @@
         "Tokyo": 4,
         "Shanghai Masters": 5,
         "Almaty": 4,
-        "Paris Masters": 2,
+        "Paris Masters": 4,
         "Davis Cup QLS R1: CZE vs KOR": 1,
         "Dallas": 3,
         "Acapulco": 5,
@@ -109424,8 +109443,8 @@
         "Houston": 66.67,
         "Davis Cup Finals RR: ESP vs CZE": 100.0,
         "Davis Cup Finals RR: CZE vs KOR": 100.0,
-        "Stockholm": 50.0,
-        "Vienna": 50.0,
+        "Stockholm": 33.33,
+        "Vienna": 42.86,
         "Davis Cup Finals QF: CZE vs AUS": 100.0,
         "Brisbane": 33.33,
         "Miami Masters": 70.0,
@@ -109448,7 +109467,8 @@
         "Halle": 50.0,
         "Adelaide": 100.0,
         "Monte Carlo": 66.67,
-        "Shanghai": 50.0
+        "Shanghai": 50.0,
+        "Paris Masters": 25.0
       }
     },
     {
@@ -109456,32 +109476,32 @@
       "decade": 2020,
       "active_span": "6 years (21-26)",
       "country": "ARG",
-      "matches_won": 113,
-      "matches_played": 238,
-      "win_pct": 47.48,
+      "matches_won": 116,
+      "matches_played": 244,
+      "win_pct": 47.54,
       "win_pct_category": "41% - 50%",
-      "career_total_matches": 238,
-      "career_win_pct": 47.48,
+      "career_total_matches": 244,
+      "career_win_pct": 47.54,
       "gs_titles": 0,
       "peak_ranking": 25,
       "top_5_wins": 0,
       "top_5_matches": 7,
       "top_5_win_pct": 0.0,
       "was_top_5": false,
-      "unique_opponents": 149,
+      "unique_opponents": 153,
       "surface_wins": {
         "Clay": 64,
-        "Hard": 45,
+        "Hard": 48,
         "Grass": 4
       },
       "surface_matches": {
-        "Hard": 103,
+        "Hard": 109,
         "Clay": 118,
         "Grass": 17
       },
       "surface_win_pcts": {
         "Clay": 54.24,
-        "Hard": 43.69,
+        "Hard": 44.04,
         "Grass": 23.53
       },
       "tourney_wins": {
@@ -109504,7 +109524,7 @@
         "Zhuhai": 2,
         "Beijing": 1,
         "Basel": 2,
-        "Paris Masters": 2,
+        "Paris Masters": 4,
         "Monte Carlo Masters": 2,
         "Lyon": 4,
         "Gstaad": 1,
@@ -109523,7 +109543,7 @@
         "Hamburg": 4,
         "Halle": 2,
         "Davis Cup QLS R2: NED vs ARG": 1,
-        "Stockholm": 2,
+        "Stockholm": 3,
         "Vienna": 1,
         "Athens": 1,
         "Davis Cup Finals QF: ARG vs GER": 1,
@@ -109565,7 +109585,7 @@
         "Shanghai Masters": 3,
         "Tokyo": 3,
         "Basel": 4,
-        "Paris Masters": 5,
+        "Paris Masters": 8,
         "Brisbane": 1,
         "Adelaide": 3,
         "Davis Cup QLS R1: ARG vs KAZ": 1,
@@ -109584,8 +109604,8 @@
         "Halle": 4,
         "Mallorca": 1,
         "Davis Cup QLS R2: NED vs ARG": 1,
-        "Stockholm": 3,
-        "Vienna": 2,
+        "Stockholm": 5,
+        "Vienna": 3,
         "Athens": 2,
         "Davis Cup Finals QF: ARG vs GER": 1,
         "Hong Kong": 2,
@@ -109616,7 +109636,7 @@
         "Zhuhai": 66.67,
         "Beijing": 50.0,
         "Basel": 50.0,
-        "Paris Masters": 40.0,
+        "Paris Masters": 50.0,
         "Monte Carlo Masters": 50.0,
         "Lyon": 66.67,
         "Gstaad": 25.0,
@@ -109635,8 +109655,8 @@
         "Hamburg": 57.14,
         "Halle": 50.0,
         "Davis Cup QLS R2: NED vs ARG": 100.0,
-        "Stockholm": 66.67,
-        "Vienna": 50.0,
+        "Stockholm": 60.0,
+        "Vienna": 33.33,
         "Athens": 50.0,
         "Davis Cup Finals QF: ARG vs GER": 100.0,
         "Hong Kong": 50.0,
@@ -109649,18 +109669,18 @@
       "active_span": "6 years (21-26)",
       "country": "ARG",
       "matches_won": 130,
-      "matches_played": 262,
-      "win_pct": 49.62,
+      "matches_played": 263,
+      "win_pct": 49.43,
       "win_pct_category": "41% - 50%",
-      "career_total_matches": 262,
-      "career_win_pct": 49.62,
+      "career_total_matches": 263,
+      "career_win_pct": 49.43,
       "gs_titles": 0,
       "peak_ranking": 18,
       "top_5_wins": 0,
       "top_5_matches": 14,
       "top_5_win_pct": 0.0,
       "was_top_5": false,
-      "unique_opponents": 146,
+      "unique_opponents": 147,
       "surface_wins": {
         "Clay": 90,
         "Hard": 37,
@@ -109668,12 +109688,12 @@
       },
       "surface_matches": {
         "Clay": 149,
-        "Hard": 101,
+        "Hard": 102,
         "Grass": 12
       },
       "surface_win_pcts": {
         "Clay": 60.4,
-        "Hard": 36.63,
+        "Hard": 36.27,
         "Grass": 25.0
       },
       "tourney_wins": {
@@ -109749,7 +109769,7 @@
         "Gijon": 1,
         "Naples": 2,
         "Basel": 5,
-        "Paris Masters": 4,
+        "Paris Masters": 5,
         "Pune": 1,
         "Auckland": 7,
         "Rio De Janeiro": 8,
@@ -109972,32 +109992,32 @@
       "decade": 2020,
       "active_span": "6 years (21-26)",
       "country": "ITA",
-      "matches_won": 108,
-      "matches_played": 191,
-      "win_pct": 56.54,
+      "matches_won": 109,
+      "matches_played": 196,
+      "win_pct": 55.61,
       "win_pct_category": "51% - 60%",
-      "career_total_matches": 191,
-      "career_win_pct": 56.54,
+      "career_total_matches": 196,
+      "career_win_pct": 55.61,
       "gs_titles": 0,
       "peak_ranking": 6,
       "top_5_wins": 1,
-      "top_5_matches": 10,
-      "top_5_win_pct": 10.0,
+      "top_5_matches": 12,
+      "top_5_win_pct": 8.33,
       "was_top_5": false,
-      "unique_opponents": 112,
+      "unique_opponents": 114,
       "surface_wins": {
         "Clay": 43,
-        "Hard": 52,
+        "Hard": 53,
         "Grass": 13
       },
       "surface_matches": {
         "Clay": 69,
-        "Hard": 100,
+        "Hard": 105,
         "Grass": 22
       },
       "surface_win_pcts": {
         "Clay": 62.32,
-        "Hard": 52.0,
+        "Hard": 50.48,
         "Grass": 59.09
       },
       "tourney_wins": {
@@ -110026,7 +110046,7 @@
         "Davis Cup Finals RR: ITA vs NED": 1,
         "Beijing": 2,
         "Shanghai Masters": 1,
-        "Vienna": 2,
+        "Vienna": 3,
         "United Cup": 3,
         "Bucharest": 4,
         "Monte Carlo Masters": 1,
@@ -110074,7 +110094,7 @@
         "Davis Cup Finals RR: ITA vs NED": 1,
         "Beijing": 4,
         "Shanghai Masters": 2,
-        "Vienna": 4,
+        "Vienna": 6,
         "United Cup": 5,
         "Auckland": 1,
         "Rotterdam": 1,
@@ -110090,7 +110110,8 @@
         "Monte Carlo": 2,
         "Laver Cup": 1,
         "Shanghai": 1,
-        "Lyon": 3
+        "Lyon": 3,
+        "ATP Finals": 3
       },
       "tourney_win_pcts": {
         "Parma": 50.0,
@@ -110139,18 +110160,18 @@
       "active_span": "5 years (22-26)",
       "country": "ITA",
       "matches_won": 78,
-      "matches_played": 158,
-      "win_pct": 49.37,
+      "matches_played": 160,
+      "win_pct": 48.75,
       "win_pct_category": "41% - 50%",
-      "career_total_matches": 158,
-      "career_win_pct": 49.37,
+      "career_total_matches": 160,
+      "career_win_pct": 48.75,
       "gs_titles": 0,
       "peak_ranking": 30,
       "top_5_wins": 2,
       "top_5_matches": 13,
       "top_5_win_pct": 15.38,
       "was_top_5": false,
-      "unique_opponents": 102,
+      "unique_opponents": 103,
       "surface_wins": {
         "Clay": 33,
         "Hard": 44,
@@ -110158,12 +110179,12 @@
       },
       "surface_matches": {
         "Clay": 59,
-        "Hard": 91,
+        "Hard": 93,
         "Grass": 8
       },
       "surface_win_pcts": {
         "Clay": 55.93,
-        "Hard": 48.35,
+        "Hard": 47.31,
         "Grass": 12.5
       },
       "tourney_wins": {
@@ -110214,7 +110235,7 @@
         "Zhuhai": 1,
         "Beijing": 2,
         "Shanghai Masters": 5,
-        "Vienna": 4,
+        "Vienna": 5,
         "Davis Cup Finals QF: ITA vs NED": 1,
         "Davis Cup Finals F: AUS vs ITA": 1,
         "Brisbane": 5,
@@ -110233,7 +110254,7 @@
         "Davis Cup Finals RR: ITA vs BRA": 1,
         "Tokyo": 3,
         "Basel": 1,
-        "Paris Masters": 1,
+        "Paris Masters": 2,
         "Dallas": 3,
         "Geneva": 3,
         "Stuttgart": 1,
@@ -110258,7 +110279,7 @@
         "Davis Cup Finals RR: ITA vs SWE": 100.0,
         "Beijing": 50.0,
         "Shanghai Masters": 60.0,
-        "Vienna": 50.0,
+        "Vienna": 40.0,
         "Davis Cup Finals F: AUS vs ITA": 100.0,
         "Brisbane": 60.0,
         "Adelaide": 50.0,
@@ -110282,31 +110303,31 @@
       "decade": 2020,
       "active_span": "5 years (22-26)",
       "country": "USA",
-      "matches_won": 147,
-      "matches_played": 238,
-      "win_pct": 61.76,
+      "matches_won": 154,
+      "matches_played": 249,
+      "win_pct": 61.85,
       "win_pct_category": "61% - 70%",
-      "career_total_matches": 238,
-      "career_win_pct": 61.76,
+      "career_total_matches": 249,
+      "career_win_pct": 61.85,
       "gs_titles": 0,
       "peak_ranking": 4,
       "top_5_wins": 5,
-      "top_5_matches": 26,
-      "top_5_win_pct": 19.23,
+      "top_5_matches": 29,
+      "top_5_win_pct": 17.24,
       "was_top_5": true,
-      "unique_opponents": 126,
+      "unique_opponents": 130,
       "surface_wins": {
-        "Hard": 103,
+        "Hard": 110,
         "Clay": 26,
         "Grass": 18
       },
       "surface_matches": {
-        "Hard": 160,
+        "Hard": 171,
         "Clay": 47,
         "Grass": 31
       },
       "surface_win_pcts": {
-        "Hard": 64.38,
+        "Hard": 64.33,
         "Clay": 55.32,
         "Grass": 58.06
       },
@@ -110334,13 +110355,14 @@
         "Roland Garros": 6,
         "Mallorca": 1,
         "Washington": 8,
-        "Basel": 5,
-        "Paris Masters": 3,
+        "Basel": 6,
+        "Paris Masters": 7,
         "Munich": 9,
         "Stuttgart": 6,
         "Hamburg": 1,
         "Halle": 2,
-        "Shanghai": 1
+        "Shanghai": 1,
+        "ATP Finals": 2
       },
       "tourney_matches": {
         "Atlanta": 4,
@@ -110368,15 +110390,15 @@
         "Shanghai Masters": 7,
         "Tokyo": 8,
         "Vienna": 1,
-        "Paris Masters": 6,
+        "Paris Masters": 11,
         "Brisbane": 1,
         "Dallas": 10,
         "Houston": 6,
         "Stuttgart": 8,
-        "Basel": 7,
+        "Basel": 9,
         "Davis Cup Finals QF: USA vs AUS": 1,
         "Munich": 10,
-        "ATP Finals": 3,
+        "ATP Finals": 7,
         "Hamburg": 2,
         "Halle": 3,
         "Davis Cup QLS R2: CZE vs USA": 2,
@@ -110406,13 +110428,14 @@
         "Roland Garros": 60.0,
         "Mallorca": 25.0,
         "Washington": 66.67,
-        "Basel": 71.43,
-        "Paris Masters": 50.0,
+        "Basel": 66.67,
+        "Paris Masters": 63.64,
         "Munich": 90.0,
         "Stuttgart": 75.0,
         "Hamburg": 50.0,
         "Halle": 66.67,
-        "Shanghai": 50.0
+        "Shanghai": 50.0,
+        "ATP Finals": 28.57
       }
     },
     {
@@ -110420,31 +110443,31 @@
       "decade": 2020,
       "active_span": "5 years (22-26)",
       "country": "USA",
-      "matches_won": 64,
-      "matches_played": 110,
-      "win_pct": 58.18,
+      "matches_won": 66,
+      "matches_played": 114,
+      "win_pct": 57.89,
       "win_pct_category": "51% - 60%",
-      "career_total_matches": 110,
-      "career_win_pct": 58.18,
+      "career_total_matches": 114,
+      "career_win_pct": 57.89,
       "gs_titles": 0,
       "peak_ranking": 12,
       "top_5_wins": 2,
       "top_5_matches": 8,
       "top_5_win_pct": 25.0,
       "was_top_5": false,
-      "unique_opponents": 71,
+      "unique_opponents": 73,
       "surface_wins": {
-        "Hard": 48,
+        "Hard": 50,
         "Clay": 10,
         "Grass": 6
       },
       "surface_matches": {
-        "Hard": 79,
+        "Hard": 83,
         "Clay": 20,
         "Grass": 11
       },
       "surface_win_pcts": {
-        "Hard": 60.76,
+        "Hard": 60.24,
         "Clay": 50.0,
         "Grass": 54.55
       },
@@ -110460,7 +110483,7 @@
         "Wimbledon": 2,
         "Washington": 2,
         "Canada Masters": 7,
-        "Paris Masters": 1,
+        "Paris Masters": 2,
         "Metz": 5,
         "Next Gen ATP Finals": 4,
         "Brisbane": 1,
@@ -110473,7 +110496,8 @@
         "US Open": 3,
         "Davis Cup QLS R2: CZE vs USA": 1,
         "Laver Cup": 1,
-        "Shanghai": 1
+        "Shanghai": 1,
+        "Vienna": 1
       },
       "tourney_matches": {
         "US Open": 7,
@@ -110497,7 +110521,7 @@
         "Washington": 4,
         "Canada Masters": 9,
         "Beijing": 2,
-        "Paris Masters": 2,
+        "Paris Masters": 4,
         "Metz": 5,
         "Next Gen ATP Finals": 5,
         "Brisbane": 2,
@@ -110506,7 +110530,8 @@
         "Cincinnati Masters": 2,
         "Davis Cup QLS R2: CZE vs USA": 2,
         "Laver Cup": 2,
-        "Shanghai": 2
+        "Shanghai": 2,
+        "Vienna": 2
       },
       "tourney_win_pcts": {
         "Winston-Salem": 75.0,
@@ -110533,7 +110558,8 @@
         "US Open": 42.86,
         "Davis Cup QLS R2: CZE vs USA": 50.0,
         "Laver Cup": 50.0,
-        "Shanghai": 50.0
+        "Shanghai": 50.0,
+        "Vienna": 50.0
       }
     },
     {
@@ -110541,31 +110567,31 @@
       "decade": 2020,
       "active_span": "5 years (22-26)",
       "country": "FRA",
-      "matches_won": 122,
-      "matches_played": 195,
-      "win_pct": 62.56,
+      "matches_won": 126,
+      "matches_played": 203,
+      "win_pct": 62.07,
       "win_pct_category": "61% - 70%",
-      "career_total_matches": 195,
-      "career_win_pct": 62.56,
+      "career_total_matches": 203,
+      "career_win_pct": 62.07,
       "gs_titles": 0,
-      "peak_ranking": 9,
+      "peak_ranking": 7,
       "top_5_wins": 3,
-      "top_5_matches": 13,
-      "top_5_win_pct": 23.08,
+      "top_5_matches": 15,
+      "top_5_win_pct": 20.0,
       "was_top_5": false,
-      "unique_opponents": 101,
+      "unique_opponents": 102,
       "surface_wins": {
-        "Hard": 77,
+        "Hard": 81,
         "Clay": 38,
         "Grass": 7
       },
       "surface_matches": {
-        "Hard": 123,
+        "Hard": 131,
         "Clay": 59,
         "Grass": 13
       },
       "surface_win_pcts": {
-        "Hard": 62.6,
+        "Hard": 61.83,
         "Clay": 64.41,
         "Grass": 53.85
       },
@@ -110593,8 +110619,8 @@
         "Cincinnati Masters": 7,
         "Davis Cup Finals RR: CZE vs FRA": 1,
         "Tokyo": 7,
-        "Basel": 3,
-        "Paris Masters": 2,
+        "Basel": 5,
+        "Paris Masters": 3,
         "Next Gen Finals": 1,
         "Davis Cup QLS R1: FRA vs BRA": 1,
         "Rotterdam": 1,
@@ -110604,10 +110630,11 @@
         "Doha": 4,
         "Madrid Masters": 4,
         "Shanghai": 1,
-        "Brussels": 2
+        "Brussels": 2,
+        "ATP Finals": 1
       },
       "tourney_matches": {
-        "Paris Masters": 5,
+        "Paris Masters": 7,
         "Montpellier": 7,
         "Marseille": 4,
         "Rome Masters": 7,
@@ -110645,7 +110672,7 @@
         "Davis Cup Finals RR: CZE vs FRA": 1,
         "Davis Cup Finals RR: FRA vs ESP": 1,
         "Tokyo": 8,
-        "Basel": 4,
+        "Basel": 7,
         "Next Gen Finals": 3,
         "Davis Cup QLS R1: FRA vs BRA": 1,
         "Rotterdam": 3,
@@ -110653,7 +110680,8 @@
         "Doha": 5,
         "Washington": 1,
         "Shanghai": 2,
-        "Brussels": 3
+        "Brussels": 3,
+        "ATP Finals": 3
       },
       "tourney_win_pcts": {
         "Montpellier": 71.43,
@@ -110679,8 +110707,8 @@
         "Cincinnati Masters": 77.78,
         "Davis Cup Finals RR: CZE vs FRA": 100.0,
         "Tokyo": 87.5,
-        "Basel": 75.0,
-        "Paris Masters": 40.0,
+        "Basel": 71.43,
+        "Paris Masters": 42.86,
         "Next Gen Finals": 33.33,
         "Davis Cup QLS R1: FRA vs BRA": 100.0,
         "Rotterdam": 33.33,
@@ -110690,7 +110718,8 @@
         "Doha": 80.0,
         "Madrid Masters": 57.14,
         "Shanghai": 50.0,
-        "Brussels": 66.67
+        "Brussels": 66.67,
+        "ATP Finals": 33.33
       }
     },
     {
@@ -110698,33 +110727,33 @@
       "decade": 2020,
       "active_span": "4 years (23-26)",
       "country": "ITA",
-      "matches_won": 86,
-      "matches_played": 160,
-      "win_pct": 53.75,
+      "matches_won": 87,
+      "matches_played": 163,
+      "win_pct": 53.37,
       "win_pct_category": "51% - 60%",
-      "career_total_matches": 160,
-      "career_win_pct": 53.75,
+      "career_total_matches": 163,
+      "career_win_pct": 53.37,
       "gs_titles": 0,
       "peak_ranking": 16,
       "top_5_wins": 1,
       "top_5_matches": 5,
       "top_5_win_pct": 20.0,
       "was_top_5": false,
-      "unique_opponents": 96,
+      "unique_opponents": 97,
       "surface_wins": {
         "Clay": 66,
         "Grass": 5,
-        "Hard": 15
+        "Hard": 16
       },
       "surface_matches": {
         "Clay": 96,
-        "Hard": 50,
+        "Hard": 53,
         "Grass": 14
       },
       "surface_win_pcts": {
         "Clay": 68.75,
         "Grass": 35.71,
-        "Hard": 30.0
+        "Hard": 30.19
       },
       "tourney_wins": {
         "Cordoba": 6,
@@ -110740,7 +110769,7 @@
         "Hamburg": 6,
         "Umag": 5,
         "Cincinnati Masters": 1,
-        "Vienna": 1,
+        "Vienna": 2,
         "Rio de Janeiro": 1,
         "Miami Masters": 1,
         "Marrakech": 7,
@@ -110780,8 +110809,8 @@
         "Tokyo": 3,
         "Shanghai Masters": 1,
         "Stockholm": 1,
-        "Vienna": 3,
-        "Paris Masters": 2,
+        "Vienna": 5,
+        "Paris Masters": 3,
         "Belgrade": 1,
         "Hong Kong": 1,
         "Auckland": 3,
@@ -110814,7 +110843,7 @@
         "Hamburg": 66.67,
         "Umag": 83.33,
         "Cincinnati Masters": 33.33,
-        "Vienna": 33.33,
+        "Vienna": 40.0,
         "Rio de Janeiro": 33.33,
         "Miami Masters": 25.0,
         "Marrakech": 87.5,
@@ -110834,31 +110863,31 @@
       "decade": 2020,
       "active_span": "4 years (23-26)",
       "country": "CZE",
-      "matches_won": 93,
-      "matches_played": 151,
-      "win_pct": 61.59,
+      "matches_won": 94,
+      "matches_played": 153,
+      "win_pct": 61.44,
       "win_pct_category": "61% - 70%",
-      "career_total_matches": 151,
-      "career_win_pct": 61.59,
+      "career_total_matches": 153,
+      "career_win_pct": 61.44,
       "gs_titles": 0,
       "peak_ranking": 12,
       "top_5_wins": 5,
       "top_5_matches": 10,
       "top_5_win_pct": 50.0,
       "was_top_5": false,
-      "unique_opponents": 92,
+      "unique_opponents": 93,
       "surface_wins": {
-        "Hard": 66,
+        "Hard": 67,
         "Clay": 20,
         "Grass": 7
       },
       "surface_matches": {
-        "Hard": 103,
+        "Hard": 105,
         "Clay": 32,
         "Grass": 16
       },
       "surface_win_pcts": {
-        "Hard": 64.08,
+        "Hard": 63.81,
         "Clay": 62.5,
         "Grass": 43.75
       },
@@ -110876,7 +110905,7 @@
         "Paris Olympics": 1,
         "Davis Cup Finals RR: CZE vs FRA": 1,
         "Shanghai Masters": 4,
-        "Vienna": 2,
+        "Vienna": 3,
         "Brisbane": 2,
         "Auckland": 6,
         "Rotterdam": 1,
@@ -110918,7 +110947,7 @@
         "Davis Cup Finals RR: CZE vs FRA": 1,
         "Beijing": 3,
         "Shanghai Masters": 5,
-        "Vienna": 3,
+        "Vienna": 5,
         "Next Gen Finals": 3,
         "Brisbane": 3,
         "Auckland": 7,
@@ -110955,7 +110984,7 @@
         "Paris Olympics": 50.0,
         "Davis Cup Finals RR: CZE vs FRA": 100.0,
         "Shanghai Masters": 80.0,
-        "Vienna": 66.67,
+        "Vienna": 60.0,
         "Brisbane": 66.67,
         "Auckland": 85.71,
         "Rotterdam": 50.0,
@@ -110984,18 +111013,18 @@
       "active_span": "3 years (24-26)",
       "country": "ARG",
       "matches_won": 58,
-      "matches_played": 124,
-      "win_pct": 46.77,
+      "matches_played": 126,
+      "win_pct": 46.03,
       "win_pct_category": "41% - 50%",
-      "career_total_matches": 124,
-      "career_win_pct": 46.77,
+      "career_total_matches": 126,
+      "career_win_pct": 46.03,
       "gs_titles": 0,
       "peak_ranking": 29,
       "top_5_wins": 2,
       "top_5_matches": 5,
       "top_5_win_pct": 40.0,
       "was_top_5": false,
-      "unique_opponents": 91,
+      "unique_opponents": 92,
       "surface_wins": {
         "Clay": 43,
         "Hard": 14,
@@ -111004,11 +111033,11 @@
       "surface_matches": {
         "Clay": 74,
         "Grass": 7,
-        "Hard": 43
+        "Hard": 45
       },
       "surface_win_pcts": {
         "Clay": 58.11,
-        "Hard": 32.56,
+        "Hard": 31.11,
         "Grass": 14.29
       },
       "tourney_wins": {
@@ -111062,7 +111091,7 @@
         "Shanghai Masters": 1,
         "Antwerp": 2,
         "Vienna": 1,
-        "Paris Masters": 1,
+        "Paris Masters": 2,
         "Belgrade": 1,
         "Brisbane": 1,
         "Auckland": 3,
@@ -111081,7 +111110,8 @@
         "Kitzbuhel": 3,
         "Beijing": 1,
         "Shanghai": 1,
-        "Brussels": 2
+        "Brussels": 2,
+        "Basel": 1
       },
       "tourney_win_pcts": {
         "Rio De Janeiro": 80.0,
@@ -303323,19 +303353,20 @@
     {
       "player1": "Adrian Mannarino",
       "player2": "Daniil Medvedev",
-      "total_matches": 9,
+      "total_matches": 10,
       "player1_wins": 4,
-      "player2_wins": 5,
+      "player2_wins": 6,
       "surface_breakdown": {
         "Grass": 6,
-        "Hard": 3
+        "Hard": 4
       },
       "tourney_breakdown": {
         "'s-Hertogenbosch": 4,
         "Canada Masters": 1,
         "Wimbledon": 2,
         "Miami Masters": 1,
-        "Beijing": 1
+        "Beijing": 1,
+        "Vienna": 1
       },
       "surface_wins": {
         "Adrian Mannarino": {
@@ -303343,7 +303374,7 @@
           "Hard": 1
         },
         "Daniil Medvedev": {
-          "Hard": 2,
+          "Hard": 3,
           "Grass": 3
         }
       },
@@ -303357,7 +303388,8 @@
           "Miami Masters": 1,
           "'s-Hertogenbosch": 2,
           "Wimbledon": 1,
-          "Beijing": 1
+          "Beijing": 1,
+          "Vienna": 1
         }
       }
     },
@@ -304009,11 +304041,11 @@
     {
       "player1": "Alexander Zverev",
       "player2": "Daniil Medvedev",
-      "total_matches": 21,
-      "player1_wins": 8,
+      "total_matches": 22,
+      "player1_wins": 9,
       "player2_wins": 13,
       "surface_breakdown": {
-        "Hard": 18,
+        "Hard": 19,
         "Clay": 2,
         "Grass": 1
       },
@@ -304032,11 +304064,12 @@
         "Cincinnati Masters": 1,
         "Beijing": 1,
         "Australian Open": 1,
-        "Halle": 1
+        "Halle": 1,
+        "ATP Finals": 1
       },
       "surface_wins": {
         "Alexander Zverev": {
-          "Hard": 8
+          "Hard": 9
         },
         "Daniil Medvedev": {
           "Hard": 10,
@@ -304052,7 +304085,8 @@
           "Canada Masters": 1,
           "Tour Finals": 2,
           "Cincinnati Masters": 1,
-          "Paris Masters": 1
+          "Paris Masters": 1,
+          "ATP Finals": 1
         },
         "Daniil Medvedev": {
           "Shanghai Masters": 1,
@@ -304498,11 +304532,11 @@
     {
       "player1": "Jan-Lennard Struff",
       "player2": "Novak Djokovic",
-      "total_matches": 7,
-      "player1_wins": 0,
+      "total_matches": 8,
+      "player1_wins": 1,
       "player2_wins": 7,
       "surface_breakdown": {
-        "Hard": 6,
+        "Hard": 7,
         "Clay": 1
       },
       "tourney_breakdown": {
@@ -304512,17 +304546,22 @@
         "Cincinnati Masters": 1,
         "US Open": 1,
         "Tokyo Olympics": 1,
-        "Davis Cup Finals RR: SRB vs GER": 1
+        "Davis Cup Finals RR: SRB vs GER": 1,
+        "Basel": 1
       },
       "surface_wins": {
-        "Jan-Lennard Struff": {},
+        "Jan-Lennard Struff": {
+          "Hard": 1
+        },
         "Novak Djokovic": {
           "Hard": 6,
           "Clay": 1
         }
       },
       "tourney_wins": {
-        "Jan-Lennard Struff": {},
+        "Jan-Lennard Struff": {
+          "Basel": 1
+        },
         "Novak Djokovic": {
           "Doha": 1,
           "Roland Garros": 1,
@@ -305249,6 +305288,42 @@
           "Roland Garros": 1,
           "Kitzbuhel": 1,
           "Davis Cup Finals RR: ESP vs SRB": 1
+        }
+      }
+    },
+    {
+      "player1": "Casper Ruud",
+      "player2": "Jan-Lennard Struff",
+      "total_matches": 5,
+      "player1_wins": 2,
+      "player2_wins": 3,
+      "surface_breakdown": {
+        "Clay": 2,
+        "Hard": 3
+      },
+      "tourney_breakdown": {
+        "Monte Carlo Masters": 2,
+        "US Open": 1,
+        "Beijing": 1,
+        "Paris Masters": 1
+      },
+      "surface_wins": {
+        "Casper Ruud": {
+          "Hard": 2
+        },
+        "Jan-Lennard Struff": {
+          "Clay": 2,
+          "Hard": 1
+        }
+      },
+      "tourney_wins": {
+        "Casper Ruud": {
+          "Beijing": 1,
+          "Paris Masters": 1
+        },
+        "Jan-Lennard Struff": {
+          "Monte Carlo Masters": 2,
+          "US Open": 1
         }
       }
     },
@@ -307192,11 +307267,11 @@
     {
       "player1": "Alex de Minaur",
       "player2": "Alexander Zverev",
-      "total_matches": 12,
-      "player1_wins": 3,
+      "total_matches": 13,
+      "player1_wins": 4,
       "player2_wins": 9,
       "surface_breakdown": {
-        "Hard": 10,
+        "Hard": 11,
         "Clay": 2
       },
       "tourney_breakdown": {
@@ -307205,7 +307280,7 @@
         "Shanghai Masters": 1,
         "Acapulco": 1,
         "ATP Cup": 1,
-        "Vienna": 1,
+        "Vienna": 2,
         "Rome Masters": 1,
         "United Cup": 1,
         "Indian Wells Masters": 1,
@@ -307215,7 +307290,7 @@
       },
       "surface_wins": {
         "Alex de Minaur": {
-          "Hard": 3
+          "Hard": 4
         },
         "Alexander Zverev": {
           "Hard": 7,
@@ -307226,7 +307301,8 @@
         "Alex de Minaur": {
           "ATP Cup": 1,
           "United Cup": 1,
-          "Laver Cup": 1
+          "Laver Cup": 1,
+          "Vienna": 1
         },
         "Alexander Zverev": {
           "Davis Cup WG R1: AUS vs GER": 1,
@@ -307483,11 +307559,11 @@
     {
       "player1": "Denis Shapovalov",
       "player2": "Taylor Fritz",
-      "total_matches": 11,
+      "total_matches": 12,
       "player1_wins": 6,
-      "player2_wins": 5,
+      "player2_wins": 6,
       "surface_breakdown": {
-        "Hard": 11
+        "Hard": 12
       },
       "tourney_breakdown": {
         "Delray Beach": 1,
@@ -307499,14 +307575,15 @@
         "Vienna": 1,
         "Acapulco": 1,
         "Miami Masters": 2,
-        "Dallas": 1
+        "Dallas": 1,
+        "Basel": 1
       },
       "surface_wins": {
         "Denis Shapovalov": {
           "Hard": 6
         },
         "Taylor Fritz": {
-          "Hard": 5
+          "Hard": 6
         }
       },
       "tourney_wins": {
@@ -307522,7 +307599,8 @@
           "Doha": 1,
           "Tokyo": 1,
           "Acapulco": 1,
-          "Miami Masters": 2
+          "Miami Masters": 2,
+          "Basel": 1
         }
       }
     },
@@ -308850,11 +308928,11 @@
     {
       "player1": "Andrey Rublev",
       "player2": "Tommy Paul",
-      "total_matches": 6,
+      "total_matches": 7,
       "player1_wins": 5,
-      "player2_wins": 1,
+      "player2_wins": 2,
       "surface_breakdown": {
-        "Hard": 4,
+        "Hard": 5,
         "Clay": 2
       },
       "tourney_breakdown": {
@@ -308863,7 +308941,8 @@
         "Madrid Masters": 1,
         "Indian Wells Masters": 1,
         "Gijon": 1,
-        "Shanghai Masters": 1
+        "Shanghai Masters": 1,
+        "Vienna": 1
       },
       "surface_wins": {
         "Andrey Rublev": {
@@ -308871,7 +308950,7 @@
           "Clay": 2
         },
         "Tommy Paul": {
-          "Hard": 1
+          "Hard": 2
         }
       },
       "tourney_wins": {
@@ -308883,7 +308962,8 @@
           "Shanghai Masters": 1
         },
         "Tommy Paul": {
-          "Indian Wells Masters": 1
+          "Indian Wells Masters": 1,
+          "Vienna": 1
         }
       }
     },
@@ -309994,11 +310074,11 @@
     {
       "player1": "Cameron Norrie",
       "player2": "Taylor Fritz",
-      "total_matches": 14,
+      "total_matches": 15,
       "player1_wins": 6,
-      "player2_wins": 8,
+      "player2_wins": 9,
       "surface_breakdown": {
-        "Hard": 14
+        "Hard": 15
       },
       "tourney_breakdown": {
         "Auckland": 1,
@@ -310013,14 +310093,15 @@
         "Davis Cup Finals RR: USA vs GBR": 1,
         "Laver Cup": 1,
         "United Cup": 2,
-        "Tokyo": 1
+        "Tokyo": 1,
+        "Stockholm": 1
       },
       "surface_wins": {
         "Cameron Norrie": {
           "Hard": 6
         },
         "Taylor Fritz": {
-          "Hard": 8
+          "Hard": 9
         }
       },
       "tourney_wins": {
@@ -310040,7 +310121,8 @@
           "ATP Cup": 1,
           "Laver Cup": 1,
           "Tokyo": 1,
-          "United Cup": 1
+          "United Cup": 1,
+          "Stockholm": 1
         }
       }
     },
@@ -312040,11 +312122,11 @@
     {
       "player1": "Daniil Medvedev",
       "player2": "Frances Tiafoe",
-      "total_matches": 8,
-      "player1_wins": 6,
+      "total_matches": 9,
+      "player1_wins": 7,
       "player2_wins": 2,
       "surface_breakdown": {
-        "Hard": 8
+        "Hard": 9
       },
       "tourney_breakdown": {
         "Washington": 1,
@@ -312053,11 +312135,12 @@
         "Miami Masters": 1,
         "Indian Wells Masters": 1,
         "Laver Cup": 1,
-        "Brisbane": 1
+        "Brisbane": 1,
+        "ATP Finals": 1
       },
       "surface_wins": {
         "Daniil Medvedev": {
-          "Hard": 6
+          "Hard": 7
         },
         "Frances Tiafoe": {
           "Hard": 2
@@ -312070,7 +312153,8 @@
           "US Open": 1,
           "Miami Masters": 1,
           "Indian Wells Masters": 1,
-          "Brisbane": 1
+          "Brisbane": 1,
+          "ATP Finals": 1
         },
         "Frances Tiafoe": {
           "Laver Cup": 1,
@@ -312999,11 +313083,11 @@
     {
       "player1": "Cameron Norrie",
       "player2": "Daniil Medvedev",
-      "total_matches": 5,
+      "total_matches": 6,
       "player1_wins": 1,
-      "player2_wins": 4,
+      "player2_wins": 5,
       "surface_breakdown": {
-        "Hard": 3,
+        "Hard": 4,
         "Clay": 2
       },
       "tourney_breakdown": {
@@ -313011,14 +313095,15 @@
         "Los Cabos": 1,
         "Miami Masters": 1,
         "Rome Masters": 1,
-        "Roland Garros": 1
+        "Roland Garros": 1,
+        "Vienna": 1
       },
       "surface_wins": {
         "Cameron Norrie": {
           "Clay": 1
         },
         "Daniil Medvedev": {
-          "Hard": 3,
+          "Hard": 4,
           "Clay": 1
         }
       },
@@ -313030,7 +313115,8 @@
           "Shanghai Masters": 1,
           "Los Cabos": 1,
           "Miami Masters": 1,
-          "Rome Masters": 1
+          "Rome Masters": 1,
+          "Vienna": 1
         }
       }
     },
@@ -314139,6 +314225,40 @@
           "Indian Wells Masters": 1
         },
         "Brandon Nakashima": {}
+      }
+    },
+    {
+      "player1": "Matteo Berrettini",
+      "player2": "Ugo Humbert",
+      "total_matches": 5,
+      "player1_wins": 4,
+      "player2_wins": 1,
+      "surface_breakdown": {
+        "Hard": 5
+      },
+      "tourney_breakdown": {
+        "US Open": 2,
+        "ATP Cup": 1,
+        "Stockholm": 1,
+        "Paris Masters": 1
+      },
+      "surface_wins": {
+        "Matteo Berrettini": {
+          "Hard": 4
+        },
+        "Ugo Humbert": {
+          "Hard": 1
+        }
+      },
+      "tourney_wins": {
+        "Matteo Berrettini": {
+          "US Open": 2,
+          "ATP Cup": 1,
+          "Paris Masters": 1
+        },
+        "Ugo Humbert": {
+          "Stockholm": 1
+        }
       }
     },
     {
@@ -315667,11 +315787,11 @@
     {
       "player1": "Alexander Zverev",
       "player2": "Carlos Alcaraz",
-      "total_matches": 12,
+      "total_matches": 13,
       "player1_wins": 6,
-      "player2_wins": 6,
+      "player2_wins": 7,
       "surface_breakdown": {
-        "Hard": 8,
+        "Hard": 9,
         "Clay": 4
       },
       "tourney_breakdown": {
@@ -315683,7 +315803,8 @@
         "Tour Finals": 1,
         "Australian Open": 2,
         "Indian Wells Masters": 1,
-        "ATP Tour Finals": 1
+        "ATP Tour Finals": 1,
+        "ATP Finals": 1
       },
       "surface_wins": {
         "Alexander Zverev": {
@@ -315692,7 +315813,7 @@
         },
         "Carlos Alcaraz": {
           "Clay": 3,
-          "Hard": 3
+          "Hard": 4
         }
       },
       "tourney_wins": {
@@ -315709,7 +315830,8 @@
           "US Open": 1,
           "Indian Wells Masters": 1,
           "Roland Garros": 1,
-          "Australian Open": 1
+          "Australian Open": 1,
+          "ATP Finals": 1
         }
       }
     },
@@ -315758,11 +315880,11 @@
     {
       "player1": "Frances Tiafoe",
       "player2": "Lorenzo Musetti",
-      "total_matches": 7,
+      "total_matches": 8,
       "player1_wins": 4,
-      "player2_wins": 3,
+      "player2_wins": 4,
       "surface_breakdown": {
-        "Hard": 4,
+        "Hard": 5,
         "Clay": 2,
         "Grass": 1
       },
@@ -315772,7 +315894,8 @@
         "Rome Masters": 1,
         "Stuttgart": 1,
         "Cincinnati Masters": 2,
-        "Roland Garros": 1
+        "Roland Garros": 1,
+        "Vienna": 1
       },
       "surface_wins": {
         "Frances Tiafoe": {
@@ -315780,7 +315903,7 @@
           "Grass": 1
         },
         "Lorenzo Musetti": {
-          "Hard": 1,
+          "Hard": 2,
           "Clay": 2
         }
       },
@@ -315793,7 +315916,8 @@
         "Lorenzo Musetti": {
           "Acapulco": 1,
           "Rome Masters": 1,
-          "Roland Garros": 1
+          "Roland Garros": 1,
+          "Vienna": 1
         }
       }
     },
@@ -315924,12 +316048,12 @@
     {
       "player1": "Carlos Alcaraz",
       "player2": "Casper Ruud",
-      "total_matches": 6,
-      "player1_wins": 5,
+      "total_matches": 7,
+      "player1_wins": 6,
       "player2_wins": 1,
       "surface_breakdown": {
         "Clay": 1,
-        "Hard": 5
+        "Hard": 6
       },
       "tourney_breakdown": {
         "Marbella": 1,
@@ -315937,12 +316061,13 @@
         "US Open": 1,
         "Beijing": 1,
         "ATP Tour Finals": 1,
-        "Indian Wells Masters": 1
+        "Indian Wells Masters": 1,
+        "Paris Masters": 1
       },
       "surface_wins": {
         "Carlos Alcaraz": {
           "Clay": 1,
-          "Hard": 4
+          "Hard": 5
         },
         "Casper Ruud": {
           "Hard": 1
@@ -315954,7 +316079,8 @@
           "Miami Masters": 1,
           "US Open": 1,
           "Beijing": 1,
-          "Indian Wells Masters": 1
+          "Indian Wells Masters": 1,
+          "Paris Masters": 1
         },
         "Casper Ruud": {
           "ATP Tour Finals": 1
@@ -316175,6 +316301,45 @@
       }
     },
     {
+      "player1": "Arthur Rinderknech",
+      "player2": "Miomir Kecmanovic",
+      "total_matches": 5,
+      "player1_wins": 3,
+      "player2_wins": 2,
+      "surface_breakdown": {
+        "Clay": 2,
+        "Hard": 3
+      },
+      "tourney_breakdown": {
+        "Serbia": 1,
+        "US Open": 1,
+        "Geneva": 1,
+        "Canada Masters": 1,
+        "Stockholm": 1
+      },
+      "surface_wins": {
+        "Arthur Rinderknech": {
+          "Hard": 2,
+          "Clay": 1
+        },
+        "Miomir Kecmanovic": {
+          "Clay": 1,
+          "Hard": 1
+        }
+      },
+      "tourney_wins": {
+        "Arthur Rinderknech": {
+          "US Open": 1,
+          "Geneva": 1,
+          "Canada Masters": 1
+        },
+        "Miomir Kecmanovic": {
+          "Serbia": 1,
+          "Stockholm": 1
+        }
+      }
+    },
+    {
       "player1": "Carlos Alcaraz",
       "player2": "Marin Cilic",
       "total_matches": 5,
@@ -316329,19 +316494,20 @@
     {
       "player1": "Hubert Hurkacz",
       "player2": "Lorenzo Musetti",
-      "total_matches": 5,
+      "total_matches": 6,
       "player1_wins": 2,
-      "player2_wins": 3,
+      "player2_wins": 4,
       "surface_breakdown": {
         "Clay": 2,
         "Grass": 2,
-        "Hard": 1
+        "Hard": 2
       },
       "tourney_breakdown": {
         "Rome Masters": 1,
         "Wimbledon": 2,
         "Rotterdam": 1,
-        "Madrid Masters": 1
+        "Madrid Masters": 1,
+        "Paris Masters": 1
       },
       "surface_wins": {
         "Hubert Hurkacz": {
@@ -316349,7 +316515,7 @@
         },
         "Lorenzo Musetti": {
           "Clay": 2,
-          "Hard": 1
+          "Hard": 2
         }
       },
       "tourney_wins": {
@@ -316359,7 +316525,8 @@
         "Lorenzo Musetti": {
           "Rome Masters": 1,
           "Rotterdam": 1,
-          "Madrid Masters": 1
+          "Madrid Masters": 1,
+          "Paris Masters": 1
         }
       }
     },
@@ -316678,23 +316845,23 @@
     {
       "player1": "Alex de Minaur",
       "player2": "Matteo Berrettini",
-      "total_matches": 5,
-      "player1_wins": 2,
+      "total_matches": 6,
+      "player1_wins": 3,
       "player2_wins": 3,
       "surface_breakdown": {
         "Grass": 2,
-        "Hard": 3
+        "Hard": 4
       },
       "tourney_breakdown": {
         "Queen's Club": 1,
         "ATP Cup": 1,
         "Wimbledon": 1,
         "Miami Masters": 1,
-        "Vienna": 1
+        "Vienna": 2
       },
       "surface_wins": {
         "Alex de Minaur": {
-          "Hard": 2
+          "Hard": 3
         },
         "Matteo Berrettini": {
           "Grass": 2,
@@ -316704,7 +316871,7 @@
       "tourney_wins": {
         "Alex de Minaur": {
           "ATP Cup": 1,
-          "Vienna": 1
+          "Vienna": 2
         },
         "Matteo Berrettini": {
           "Queen's Club": 1,
@@ -316716,12 +316883,12 @@
     {
       "player1": "Alexander Zverev",
       "player2": "Tallon Griekspoor",
-      "total_matches": 13,
-      "player1_wins": 10,
+      "total_matches": 14,
+      "player1_wins": 11,
       "player2_wins": 3,
       "surface_breakdown": {
         "Grass": 1,
-        "Hard": 9,
+        "Hard": 10,
         "Clay": 3
       },
       "tourney_breakdown": {
@@ -316733,13 +316900,13 @@
         "Shanghai Masters": 1,
         "Paris Masters": 1,
         "Munich": 1,
-        "Vienna": 1,
+        "Vienna": 2,
         "United Cup": 1
       },
       "surface_wins": {
         "Alexander Zverev": {
           "Grass": 1,
-          "Hard": 6,
+          "Hard": 7,
           "Clay": 3
         },
         "Tallon Griekspoor": {
@@ -316755,7 +316922,7 @@
           "Shanghai Masters": 1,
           "Paris Masters": 1,
           "Munich": 1,
-          "Vienna": 1,
+          "Vienna": 2,
           "United Cup": 1
         },
         "Tallon Griekspoor": {
@@ -316844,23 +317011,25 @@
     {
       "player1": "Carlos Alcaraz",
       "player2": "Daniil Medvedev",
-      "total_matches": 9,
-      "player1_wins": 6,
+      "total_matches": 11,
+      "player1_wins": 8,
       "player2_wins": 3,
       "surface_breakdown": {
         "Grass": 3,
-        "Hard": 6
+        "Hard": 8
       },
       "tourney_breakdown": {
         "Wimbledon": 3,
         "Indian Wells Masters": 3,
         "US Open": 1,
         "Tour Finals": 1,
-        "Beijing": 1
+        "Beijing": 1,
+        "Vienna": 1,
+        "ATP Finals": 1
       },
       "surface_wins": {
         "Carlos Alcaraz": {
-          "Hard": 4,
+          "Hard": 6,
           "Grass": 2
         },
         "Daniil Medvedev": {
@@ -316873,7 +317042,9 @@
           "Indian Wells Masters": 2,
           "Wimbledon": 2,
           "Tour Finals": 1,
-          "Beijing": 1
+          "Beijing": 1,
+          "Vienna": 1,
+          "ATP Finals": 1
         },
         "Daniil Medvedev": {
           "Wimbledon": 1,
@@ -317580,6 +317751,46 @@
           "Roland Garros": 1
         },
         "Hubert Hurkacz": {}
+      }
+    },
+    {
+      "player1": "Carlos Alcaraz",
+      "player2": "Matteo Berrettini",
+      "total_matches": 5,
+      "player1_wins": 4,
+      "player2_wins": 1,
+      "surface_breakdown": {
+        "Hard": 3,
+        "Clay": 1,
+        "Grass": 1
+      },
+      "tourney_breakdown": {
+        "Vienna": 1,
+        "Australian Open": 1,
+        "Rio de Janeiro": 1,
+        "Wimbledon": 1,
+        "Paris Masters": 1
+      },
+      "surface_wins": {
+        "Carlos Alcaraz": {
+          "Hard": 2,
+          "Clay": 1,
+          "Grass": 1
+        },
+        "Matteo Berrettini": {
+          "Hard": 1
+        }
+      },
+      "tourney_wins": {
+        "Carlos Alcaraz": {
+          "Vienna": 1,
+          "Rio de Janeiro": 1,
+          "Wimbledon": 1,
+          "Paris Masters": 1
+        },
+        "Matteo Berrettini": {
+          "Australian Open": 1
+        }
       }
     },
     {
@@ -318420,27 +318631,28 @@
     {
       "player1": "Alex de Minaur",
       "player2": "Carlos Alcaraz",
-      "total_matches": 6,
+      "total_matches": 7,
       "player1_wins": 0,
-      "player2_wins": 6,
+      "player2_wins": 7,
       "surface_breakdown": {
         "Clay": 2,
         "Grass": 1,
-        "Hard": 3
+        "Hard": 4
       },
       "tourney_breakdown": {
         "Barcelona": 2,
         "Queen's Club": 1,
         "Rotterdam": 1,
         "ATP Finals": 1,
-        "Australian Open": 1
+        "Australian Open": 1,
+        "Vienna": 1
       },
       "surface_wins": {
         "Alex de Minaur": {},
         "Carlos Alcaraz": {
           "Clay": 2,
           "Grass": 1,
-          "Hard": 3
+          "Hard": 4
         }
       },
       "tourney_wins": {
@@ -318450,7 +318662,8 @@
           "Queen's Club": 1,
           "Rotterdam": 1,
           "ATP Finals": 1,
-          "Australian Open": 1
+          "Australian Open": 1,
+          "Vienna": 1
         }
       }
     },
@@ -318571,18 +318784,19 @@
     {
       "player1": "Alexander Zverev",
       "player2": "Lorenzo Musetti",
-      "total_matches": 5,
+      "total_matches": 6,
       "player1_wins": 2,
-      "player2_wins": 3,
+      "player2_wins": 4,
       "surface_breakdown": {
         "Clay": 3,
-        "Hard": 2
+        "Hard": 3
       },
       "tourney_breakdown": {
         "Madrid Masters": 1,
         "Paris Olympics": 1,
         "Vienna": 2,
-        "Rome Masters": 1
+        "Rome Masters": 1,
+        "Paris Masters": 1
       },
       "surface_wins": {
         "Alexander Zverev": {
@@ -318591,7 +318805,7 @@
         },
         "Lorenzo Musetti": {
           "Clay": 2,
-          "Hard": 1
+          "Hard": 2
         }
       },
       "tourney_wins": {
@@ -318602,7 +318816,8 @@
         "Lorenzo Musetti": {
           "Paris Olympics": 1,
           "Vienna": 1,
-          "Rome Masters": 1
+          "Rome Masters": 1,
+          "Paris Masters": 1
         }
       }
     },
@@ -318694,12 +318909,12 @@
     {
       "player1": "Carlos Alcaraz",
       "player2": "Karen Khachanov",
-      "total_matches": 6,
-      "player1_wins": 6,
+      "total_matches": 7,
+      "player1_wins": 7,
       "player2_wins": 0,
       "surface_breakdown": {
         "Clay": 4,
-        "Hard": 2
+        "Hard": 3
       },
       "tourney_breakdown": {
         "Roland Garros": 1,
@@ -318707,12 +318922,13 @@
         "Madrid Masters": 1,
         "Beijing": 1,
         "Rome Masters": 1,
-        "Doha": 1
+        "Doha": 1,
+        "Vienna": 1
       },
       "surface_wins": {
         "Carlos Alcaraz": {
           "Clay": 4,
-          "Hard": 2
+          "Hard": 3
         },
         "Karen Khachanov": {}
       },
@@ -318723,7 +318939,8 @@
           "Madrid Masters": 1,
           "Beijing": 1,
           "Rome Masters": 1,
-          "Doha": 1
+          "Doha": 1,
+          "Vienna": 1
         },
         "Karen Khachanov": {}
       }
@@ -318892,12 +319109,12 @@
     {
       "player1": "Lorenzo Musetti",
       "player2": "Taylor Fritz",
-      "total_matches": 8,
+      "total_matches": 9,
       "player1_wins": 5,
-      "player2_wins": 3,
+      "player2_wins": 4,
       "surface_breakdown": {
         "Grass": 2,
-        "Hard": 4,
+        "Hard": 5,
         "Clay": 2
       },
       "tourney_breakdown": {
@@ -318907,7 +319124,8 @@
         "Paris Olympics": 1,
         "ATP Finals": 1,
         "Australian Open": 1,
-        "Lyon": 1
+        "Lyon": 1,
+        "Stockholm": 1
       },
       "surface_wins": {
         "Lorenzo Musetti": {
@@ -318917,7 +319135,7 @@
         },
         "Taylor Fritz": {
           "Grass": 1,
-          "Hard": 2
+          "Hard": 3
         }
       },
       "tourney_wins": {
@@ -318931,7 +319149,8 @@
         "Taylor Fritz": {
           "Wimbledon": 1,
           "Davis Cup Finals QF: ITA vs USA": 1,
-          "ATP Finals": 1
+          "ATP Finals": 1,
+          "Stockholm": 1
         }
       }
     },
@@ -319205,11 +319424,11 @@
     {
       "player1": "Carlos Alcaraz",
       "player2": "Tommy Paul",
-      "total_matches": 9,
-      "player1_wins": 7,
+      "total_matches": 10,
+      "player1_wins": 8,
       "player2_wins": 2,
       "surface_breakdown": {
-        "Hard": 6,
+        "Hard": 7,
         "Grass": 1,
         "Clay": 2
       },
@@ -319221,11 +319440,12 @@
         "Paris Olympics": 1,
         "Roland Garros": 1,
         "Australian Open": 1,
-        "US Open": 1
+        "US Open": 1,
+        "Vienna": 1
       },
       "surface_wins": {
         "Carlos Alcaraz": {
-          "Hard": 4,
+          "Hard": 5,
           "Grass": 1,
           "Clay": 2
         },
@@ -319241,7 +319461,8 @@
           "Paris Olympics": 1,
           "Roland Garros": 1,
           "Australian Open": 1,
-          "US Open": 1
+          "US Open": 1,
+          "Vienna": 1
         },
         "Tommy Paul": {
           "Canada Masters": 2
@@ -319752,6 +319973,42 @@
       }
     },
     {
+      "player1": "Ben Shelton",
+      "player2": "Tommy Paul",
+      "total_matches": 5,
+      "player1_wins": 3,
+      "player2_wins": 2,
+      "surface_breakdown": {
+        "Hard": 5
+      },
+      "tourney_breakdown": {
+        "Australian Open": 1,
+        "US Open": 1,
+        "Tokyo": 1,
+        "Dallas": 1,
+        "Paris Masters": 1
+      },
+      "surface_wins": {
+        "Ben Shelton": {
+          "Hard": 3
+        },
+        "Tommy Paul": {
+          "Hard": 2
+        }
+      },
+      "tourney_wins": {
+        "Ben Shelton": {
+          "US Open": 1,
+          "Tokyo": 1,
+          "Paris Masters": 1
+        },
+        "Tommy Paul": {
+          "Australian Open": 1,
+          "Dallas": 1
+        }
+      }
+    },
+    {
       "player1": "Luciano Darderi",
       "player2": "Sebastian Baez",
       "total_matches": 9,
@@ -319988,11 +320245,11 @@
     {
       "player1": "Carlos Alcaraz",
       "player2": "Taylor Fritz",
-      "total_matches": 6,
-      "player1_wins": 6,
+      "total_matches": 7,
+      "player1_wins": 7,
       "player2_wins": 0,
       "surface_breakdown": {
-        "Hard": 5,
+        "Hard": 6,
         "Grass": 1
       },
       "tourney_breakdown": {
@@ -320000,11 +320257,12 @@
         "Laver Cup": 2,
         "Wimbledon": 1,
         "Tokyo": 1,
-        "ATP Finals": 1
+        "ATP Finals": 1,
+        "Paris Masters": 1
       },
       "surface_wins": {
         "Carlos Alcaraz": {
-          "Hard": 5,
+          "Hard": 6,
           "Grass": 1
         },
         "Taylor Fritz": {}
@@ -320015,7 +320273,8 @@
           "Laver Cup": 2,
           "Wimbledon": 1,
           "Tokyo": 1,
-          "ATP Finals": 1
+          "ATP Finals": 1,
+          "Paris Masters": 1
         },
         "Taylor Fritz": {}
       }
@@ -320179,13 +320438,13 @@
     {
       "player1": "Alexander Zverev",
       "player2": "Arthur Fils",
-      "total_matches": 7,
-      "player1_wins": 5,
+      "total_matches": 8,
+      "player1_wins": 6,
       "player2_wins": 2,
       "surface_breakdown": {
         "Clay": 3,
         "Grass": 1,
-        "Hard": 3
+        "Hard": 4
       },
       "tourney_breakdown": {
         "Hamburg": 2,
@@ -320193,13 +320452,14 @@
         "Paris Masters": 1,
         "Miami Masters": 1,
         "Rome Masters": 1,
-        "Indian Wells Masters": 1
+        "Indian Wells Masters": 1,
+        "ATP Finals": 1
       },
       "surface_wins": {
         "Alexander Zverev": {
           "Clay": 2,
           "Grass": 1,
-          "Hard": 2
+          "Hard": 3
         },
         "Arthur Fils": {
           "Clay": 1,
@@ -320212,11 +320472,52 @@
           "Halle": 1,
           "Paris Masters": 1,
           "Rome Masters": 1,
-          "Indian Wells Masters": 1
+          "Indian Wells Masters": 1,
+          "ATP Finals": 1
         },
         "Arthur Fils": {
           "Hamburg": 1,
           "Miami Masters": 1
+        }
+      }
+    },
+    {
+      "player1": "Ben Shelton",
+      "player2": "Carlos Alcaraz",
+      "total_matches": 6,
+      "player1_wins": 1,
+      "player2_wins": 5,
+      "surface_breakdown": {
+        "Hard": 5,
+        "Clay": 1
+      },
+      "tourney_breakdown": {
+        "Canada Masters": 1,
+        "Laver Cup": 1,
+        "Roland Garros": 1,
+        "US Open": 1,
+        "Paris Masters": 1,
+        "ATP Finals": 1
+      },
+      "surface_wins": {
+        "Ben Shelton": {
+          "Hard": 1
+        },
+        "Carlos Alcaraz": {
+          "Hard": 4,
+          "Clay": 1
+        }
+      },
+      "tourney_wins": {
+        "Ben Shelton": {
+          "US Open": 1
+        },
+        "Carlos Alcaraz": {
+          "Canada Masters": 1,
+          "Laver Cup": 1,
+          "Roland Garros": 1,
+          "Paris Masters": 1,
+          "ATP Finals": 1
         }
       }
     },
@@ -320296,11 +320597,11 @@
     {
       "player1": "Botic van de Zandschulp",
       "player2": "Ugo Humbert",
-      "total_matches": 5,
+      "total_matches": 6,
       "player1_wins": 0,
-      "player2_wins": 5,
+      "player2_wins": 6,
       "surface_breakdown": {
-        "Hard": 3,
+        "Hard": 4,
         "Clay": 1,
         "Grass": 1
       },
@@ -320309,12 +320610,13 @@
         "Miami Masters": 1,
         "Madrid Masters": 1,
         "Wimbledon": 1,
-        "Montpellier": 1
+        "Montpellier": 1,
+        "Paris Masters": 1
       },
       "surface_wins": {
         "Botic van de Zandschulp": {},
         "Ugo Humbert": {
-          "Hard": 3,
+          "Hard": 4,
           "Clay": 1,
           "Grass": 1
         }
@@ -320326,7 +320628,8 @@
           "Miami Masters": 1,
           "Madrid Masters": 1,
           "Wimbledon": 1,
-          "Montpellier": 1
+          "Montpellier": 1,
+          "Paris Masters": 1
         }
       }
     },
@@ -320370,6 +320673,41 @@
           "Australian Open": 2,
           "Paris Masters": 1,
           "ATP Finals": 1
+        }
+      }
+    },
+    {
+      "player1": "Holger Rune",
+      "player2": "Miomir Kecmanovic",
+      "total_matches": 5,
+      "player1_wins": 4,
+      "player2_wins": 1,
+      "surface_breakdown": {
+        "Hard": 5
+      },
+      "tourney_breakdown": {
+        "Stockholm": 2,
+        "Basel": 1,
+        "Australian Open": 1,
+        "Davis Cup QLS R1: DEN vs SRB": 1
+      },
+      "surface_wins": {
+        "Holger Rune": {
+          "Hard": 4
+        },
+        "Miomir Kecmanovic": {
+          "Hard": 1
+        }
+      },
+      "tourney_wins": {
+        "Holger Rune": {
+          "Basel": 1,
+          "Australian Open": 1,
+          "Davis Cup QLS R1: DEN vs SRB": 1,
+          "Stockholm": 1
+        },
+        "Miomir Kecmanovic": {
+          "Stockholm": 1
         }
       }
     },
@@ -320493,11 +320831,11 @@
     {
       "player1": "Flavio Cobolli",
       "player2": "Frances Tiafoe",
-      "total_matches": 5,
+      "total_matches": 6,
       "player1_wins": 1,
-      "player2_wins": 4,
+      "player2_wins": 5,
       "surface_breakdown": {
-        "Hard": 4,
+        "Hard": 5,
         "Grass": 1
       },
       "tourney_breakdown": {
@@ -320505,14 +320843,15 @@
         "Washington": 1,
         "Acapulco": 1,
         "Indian Wells Masters": 1,
-        "Halle": 1
+        "Halle": 1,
+        "ATP Finals": 1
       },
       "surface_wins": {
         "Flavio Cobolli": {
           "Hard": 1
         },
         "Frances Tiafoe": {
-          "Hard": 3,
+          "Hard": 4,
           "Grass": 1
         }
       },
@@ -320524,7 +320863,8 @@
           "Delray Beach": 1,
           "Washington": 1,
           "Indian Wells Masters": 1,
-          "Halle": 1
+          "Halle": 1,
+          "ATP Finals": 1
         }
       }
     },
@@ -320876,11 +321216,11 @@
     {
       "player1": "Alexander Zverev",
       "player2": "Ben Shelton",
-      "total_matches": 5,
-      "player1_wins": 5,
+      "total_matches": 6,
+      "player1_wins": 6,
       "player2_wins": 0,
       "surface_breakdown": {
-        "Hard": 3,
+        "Hard": 4,
         "Clay": 1,
         "Grass": 1
       },
@@ -320888,12 +321228,12 @@
         "Cincinnati Masters": 1,
         "Munich": 1,
         "Stuttgart": 1,
-        "ATP Finals": 1,
+        "ATP Finals": 2,
         "US Open": 1
       },
       "surface_wins": {
         "Alexander Zverev": {
-          "Hard": 3,
+          "Hard": 4,
           "Clay": 1,
           "Grass": 1
         },
@@ -320904,7 +321244,7 @@
           "Cincinnati Masters": 1,
           "Munich": 1,
           "Stuttgart": 1,
-          "ATP Finals": 1,
+          "ATP Finals": 2,
           "US Open": 1
         },
         "Ben Shelton": {}
@@ -348553,23 +348893,24 @@
     {
       "player1": "Holger Rune",
       "player2": "Taylor Fritz",
-      "total_matches": 3,
+      "total_matches": 4,
       "player1_wins": 1,
-      "player2_wins": 2,
+      "player2_wins": 3,
       "surface_breakdown": {
-        "Hard": 3
+        "Hard": 4
       },
       "tourney_breakdown": {
         "Miami Masters": 1,
         "Indian Wells Masters": 1,
-        "Shanghai Masters": 1
+        "Shanghai Masters": 1,
+        "Stockholm": 1
       },
       "surface_wins": {
         "Holger Rune": {
           "Hard": 1
         },
         "Taylor Fritz": {
-          "Hard": 2
+          "Hard": 3
         }
       },
       "tourney_wins": {
@@ -348578,7 +348919,8 @@
         },
         "Taylor Fritz": {
           "Miami Masters": 1,
-          "Shanghai Masters": 1
+          "Shanghai Masters": 1,
+          "Stockholm": 1
         }
       }
     },
@@ -348768,42 +349110,6 @@
           "Indian Wells Masters": 1
         },
         "Lorenzo Musetti": {
-          "Roland Garros": 1
-        }
-      }
-    },
-    {
-      "player1": "Ben Shelton",
-      "player2": "Carlos Alcaraz",
-      "total_matches": 4,
-      "player1_wins": 1,
-      "player2_wins": 3,
-      "surface_breakdown": {
-        "Hard": 3,
-        "Clay": 1
-      },
-      "tourney_breakdown": {
-        "Canada Masters": 1,
-        "Laver Cup": 1,
-        "Roland Garros": 1,
-        "US Open": 1
-      },
-      "surface_wins": {
-        "Ben Shelton": {
-          "Hard": 1
-        },
-        "Carlos Alcaraz": {
-          "Hard": 2,
-          "Clay": 1
-        }
-      },
-      "tourney_wins": {
-        "Ben Shelton": {
-          "US Open": 1
-        },
-        "Carlos Alcaraz": {
-          "Canada Masters": 1,
-          "Laver Cup": 1,
           "Roland Garros": 1
         }
       }
@@ -349317,9 +349623,9 @@
     }
   ],
   "metadata": {
-    "total_matches": 152426,
-    "total_players": 4327,
-    "total_matchups": 73481,
+    "total_matches": 152569,
+    "total_players": 4328,
+    "total_matchups": 73520,
     "year_range": {
       "min": 1968,
       "max": 2026

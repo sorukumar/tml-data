@@ -15,17 +15,17 @@
   },
   "2_to_5_years": {
     "label": "2-5 years",
-    "count": 1334,
+    "count": 1332,
     "min_years": 2,
     "max_years": 5,
-    "percentage": 17.45
+    "percentage": 17.43
   },
   "5_to_10_years": {
     "label": "5-10 years",
-    "count": 1465,
+    "count": 1467,
     "min_years": 5,
     "max_years": 10,
-    "percentage": 19.17
+    "percentage": 19.19
   },
   "10_to_15_years": {
     "label": "10-15 years",

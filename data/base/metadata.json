@@ -1,11 +1,11 @@
 {
-  "fetch_date": "2026-11-14T04:32:23.887625+00:00",
-  "updated_at": "2026-11-14T04:32:23.887625+00:00",
-  "total_matches": 200105,
+  "fetch_date": "2026-12-01T13:13:10.317656+00:00",
+  "updated_at": "2026-12-01T13:13:10.317656+00:00",
+  "total_matches": 200264,
   "total_players": 7622,
-  "total_h2h_matchups": 113744,
+  "total_h2h_matchups": 113794,
   "grand_slam_matches": 28423,
-  "date_range": "19680101 to 20261025",
+  "date_range": "19680101 to 20261122",
   "columns": [
     "tourney_id",
     "tourney_name",
@@ -59,7 +59,7 @@
     "l_bpFaced"
   ],
   "shape": [
-    200105,
+    200264,
     50
   ],
   "format": "parquet",

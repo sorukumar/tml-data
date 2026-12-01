@@ -93,7 +93,7 @@
       2025,
       2026
     ],
-    "total_titles": 1189,
+    "total_titles": 1191,
     "peak_year": 2015
   },
   {
@@ -922,6 +922,27 @@
     "peak_year": 1969
   },
   {
+    "player": "Alexander Zverev",
+    "country": "GER",
+    "years_active": [
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total_titles": 582,
+    "peak_year": 2024
+  },
+  {
     "player": "Carlos Moya",
     "country": "ESP",
     "years_active": [
@@ -944,27 +965,6 @@
     ],
     "total_titles": 578,
     "peak_year": 2004
-  },
-  {
-    "player": "Alexander Zverev",
-    "country": "GER",
-    "years_active": [
-      2014,
-      2015,
-      2016,
-      2017,
-      2018,
-      2019,
-      2020,
-      2021,
-      2022,
-      2023,
-      2024,
-      2025,
-      2026
-    ],
-    "total_titles": 575,
-    "peak_year": 2024
   },
   {
     "player": "John Newcombe",

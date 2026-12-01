@@ -120,13 +120,13 @@
     "player_id": "W367",
     "player_name": "Stan Wawrinka",
     "career_start": "2003-07-07",
-    "career_end": "2026-10-22",
-    "career_length_days": 8508,
-    "career_length_years": 23.29,
-    "total_matches": 990,
+    "career_end": "2026-10-27",
+    "career_length_days": 8513,
+    "career_length_years": 23.31,
+    "total_matches": 991,
     "wins": 593,
-    "losses": 397,
-    "win_pct": 59.9,
+    "losses": 398,
+    "win_pct": 59.84,
     "best_rank": 3.0
   },
   {
@@ -182,6 +182,19 @@
     "best_rank": 19.0
   },
   {
+    "player_id": "D643",
+    "player_name": "Novak Djokovic",
+    "career_start": "2004-04-09",
+    "career_end": "2026-11-04",
+    "career_length_days": 8244,
+    "career_length_years": 22.57,
+    "total_matches": 1434,
+    "wins": 1191,
+    "losses": 243,
+    "win_pct": 83.05,
+    "best_rank": 1.0
+  },
+  {
     "player_id": "N409",
     "player_name": "Rafael Nadal",
     "career_start": "2002-04-29",
@@ -192,19 +205,6 @@
     "wins": 1091,
     "losses": 235,
     "win_pct": 82.28,
-    "best_rank": 1.0
-  },
-  {
-    "player_id": "D643",
-    "player_name": "Novak Djokovic",
-    "career_start": "2004-04-09",
-    "career_end": "2026-10-09",
-    "career_length_days": 8218,
-    "career_length_years": 22.5,
-    "total_matches": 1430,
-    "wins": 1189,
-    "losses": 241,
-    "win_pct": 83.15,
     "best_rank": 1.0
   },
   {
@@ -663,6 +663,19 @@
     "best_rank": 270.0
   },
   {
+    "player_id": "ME82",
+    "player_name": "Adrian Mannarino",
+    "career_start": "2008-05-25",
+    "career_end": "2026-11-10",
+    "career_length_days": 6743,
+    "career_length_years": 18.46,
+    "total_matches": 713,
+    "wins": 330,
+    "losses": 383,
+    "win_pct": 46.28,
+    "best_rank": 17.0
+  },
+  {
     "player_id": "T742",
     "player_name": "Janko Tipsarevic",
     "career_start": "2001-04-27",
@@ -676,19 +689,6 @@
     "best_rank": 8.0
   },
   {
-    "player_id": "ME82",
-    "player_name": "Adrian Mannarino",
-    "career_start": "2008-05-25",
-    "career_end": "2026-10-23",
-    "career_length_days": 6725,
-    "career_length_years": 18.41,
-    "total_matches": 709,
-    "wins": 328,
-    "losses": 381,
-    "win_pct": 46.26,
-    "best_rank": 17.0
-  },
-  {
     "player_id": "P280",
     "player_name": "Andrei Pavel",
     "career_start": "1991-05-03",
@@ -700,6 +700,19 @@
     "losses": 267,
     "win_pct": 51.28,
     "best_rank": 13.0
+  },
+  {
+    "player_id": "D875",
+    "player_name": "Grigor Dimitrov",
+    "career_start": "2008-06-15",
+    "career_end": "2026-10-27",
+    "career_length_days": 6708,
+    "career_length_years": 18.37,
+    "total_matches": 810,
+    "wins": 491,
+    "losses": 319,
+    "win_pct": 60.62,
+    "best_rank": 3.0
   },
   {
     "player_id": "W006",
@@ -752,19 +765,6 @@
     "losses": 223,
     "win_pct": 51.94,
     "best_rank": 19.0
-  },
-  {
-    "player_id": "D875",
-    "player_name": "Grigor Dimitrov",
-    "career_start": "2008-06-15",
-    "career_end": "2026-09-19",
-    "career_length_days": 6670,
-    "career_length_years": 18.26,
-    "total_matches": 809,
-    "wins": 491,
-    "losses": 318,
-    "win_pct": 60.69,
-    "best_rank": 3.0
   },
   {
     "player_id": "S694",
@@ -3094,6 +3094,19 @@
     "best_rank": 8.0
   },
   {
+    "player_id": "D994",
+    "player_name": "James Duckworth",
+    "career_start": "2012-01-01",
+    "career_end": "2026-11-09",
+    "career_length_days": 5426,
+    "career_length_years": 14.86,
+    "total_matches": 228,
+    "wins": 87,
+    "losses": 141,
+    "win_pct": 38.16,
+    "best_rank": 49.0
+  },
+  {
     "player_id": "V034",
     "player_name": "Raul Antonio Viver",
     "career_start": "1978-09-22",
@@ -3170,19 +3183,6 @@
     "losses": 290,
     "win_pct": 56.65,
     "best_rank": 4.0
-  },
-  {
-    "player_id": "D994",
-    "player_name": "James Duckworth",
-    "career_start": "2012-01-01",
-    "career_end": "2026-10-23",
-    "career_length_days": 5409,
-    "career_length_years": 14.81,
-    "total_matches": 227,
-    "wins": 87,
-    "losses": 140,
-    "win_pct": 38.33,
-    "best_rank": 49.0
   },
   {
     "player_id": "H029",
@@ -4966,6 +4966,19 @@
     "best_rank": 70.0
   },
   {
+    "player_id": "SL28",
+    "player_name": "Jan-Lennard Struff",
+    "career_start": "2013-04-22",
+    "career_end": "2026-11-05",
+    "career_length_days": 4945,
+    "career_length_years": 13.54,
+    "total_matches": 548,
+    "wins": 260,
+    "losses": 288,
+    "win_pct": 47.45,
+    "best_rank": 21.0
+  },
+  {
     "player_id": "D874",
     "player_name": "Federico Delbonis",
     "career_start": "2009-07-26",
@@ -5055,19 +5068,6 @@
     "losses": 318,
     "win_pct": 55.08,
     "best_rank": 5.0
-  },
-  {
-    "player_id": "SL28",
-    "player_name": "Jan-Lennard Struff",
-    "career_start": "2013-04-22",
-    "career_end": "2026-10-25",
-    "career_length_days": 4934,
-    "career_length_years": 13.51,
-    "total_matches": 541,
-    "wins": 255,
-    "losses": 286,
-    "win_pct": 47.13,
-    "best_rank": 21.0
   },
   {
     "player_id": "G024",
@@ -5369,6 +5369,19 @@
     "best_rank": 90.0
   },
   {
+    "player_id": "Z355",
+    "player_name": "Alexander Zverev",
+    "career_start": "2013-07-15",
+    "career_end": "2026-11-22",
+    "career_length_days": 4878,
+    "career_length_years": 13.36,
+    "total_matches": 819,
+    "wins": 582,
+    "losses": 237,
+    "win_pct": 71.06,
+    "best_rank": 1.0
+  },
+  {
     "player_id": "M194",
     "player_name": "Robert Machan",
     "career_start": "1970-05-25",
@@ -5380,6 +5393,19 @@
     "losses": 39,
     "win_pct": 33.9,
     "best_rank": 135.0
+  },
+  {
+    "player_id": "Y218",
+    "player_name": "Elias Ymer",
+    "career_start": "2013-07-08",
+    "career_end": "2026-11-08",
+    "career_length_days": 4871,
+    "career_length_years": 13.34,
+    "total_matches": 129,
+    "wins": 45,
+    "losses": 84,
+    "win_pct": 34.88,
+    "best_rank": 108.0
   },
   {
     "player_id": "R012",
@@ -5549,19 +5575,6 @@
     "losses": 34,
     "win_pct": 42.37,
     "best_rank": 106.0
-  },
-  {
-    "player_id": "Z355",
-    "player_name": "Alexander Zverev",
-    "career_start": "2013-07-15",
-    "career_end": "2026-10-17",
-    "career_length_days": 4842,
-    "career_length_years": 13.26,
-    "total_matches": 809,
-    "wins": 575,
-    "losses": 234,
-    "win_pct": 71.08,
-    "best_rank": 2.0
   },
   {
     "player_id": "N044",
@@ -5863,6 +5876,19 @@
     "best_rank": 6.0
   },
   {
+    "player_id": "KE29",
+    "player_name": "Karen Khachanov",
+    "career_start": "2013-09-16",
+    "career_end": "2026-11-04",
+    "career_length_days": 4797,
+    "career_length_years": 13.13,
+    "total_matches": 584,
+    "wins": 339,
+    "losses": 245,
+    "win_pct": 58.05,
+    "best_rank": 8.0
+  },
+  {
     "player_id": "C216",
     "player_name": "Tomas Carbonell",
     "career_start": "1986-04-07",
@@ -5887,19 +5913,6 @@
     "losses": 139,
     "win_pct": 43.27,
     "best_rank": 36.0
-  },
-  {
-    "player_id": "KE29",
-    "player_name": "Karen Khachanov",
-    "career_start": "2013-09-16",
-    "career_end": "2026-10-23",
-    "career_length_days": 4785,
-    "career_length_years": 13.1,
-    "total_matches": 581,
-    "wins": 338,
-    "losses": 243,
-    "win_pct": 58.18,
-    "best_rank": 8.0
   },
   {
     "player_id": "N082",
@@ -6381,19 +6394,6 @@
     "losses": 21,
     "win_pct": 46.15,
     "best_rank": 159.0
-  },
-  {
-    "player_id": "Y218",
-    "player_name": "Elias Ymer",
-    "career_start": "2013-07-08",
-    "career_end": "2026-06-08",
-    "career_length_days": 4718,
-    "career_length_years": 12.92,
-    "total_matches": 128,
-    "wins": 45,
-    "losses": 83,
-    "win_pct": 35.16,
-    "best_rank": 108.0
   },
   {
     "player_id": "C433",
@@ -7124,6 +7124,19 @@
     "best_rank": 38.0
   },
   {
+    "player_id": "BG23",
+    "player_name": "Nikoloz Basilashvili",
+    "career_start": "2014-04-21",
+    "career_end": "2026-10-29",
+    "career_length_days": 4574,
+    "career_length_years": 12.52,
+    "total_matches": 360,
+    "wins": 168,
+    "losses": 192,
+    "win_pct": 46.67,
+    "best_rank": 16.0
+  },
+  {
     "player_id": "E051",
     "player_name": "Aly El Dawoudi",
     "career_start": "1969-03-28",
@@ -7135,19 +7148,6 @@
     "losses": 12,
     "win_pct": 55.56,
     "best_rank": 262.0
-  },
-  {
-    "player_id": "BG23",
-    "player_name": "Nikoloz Basilashvili",
-    "career_start": "2014-04-21",
-    "career_end": "2026-10-25",
-    "career_length_days": 4570,
-    "career_length_years": 12.51,
-    "total_matches": 358,
-    "wins": 167,
-    "losses": 191,
-    "win_pct": 46.65,
-    "best_rank": 16.0
   },
   {
     "player_id": "C230",
@@ -7527,6 +7527,19 @@
     "best_rank": NaN
   },
   {
+    "player_id": "TD51",
+    "player_name": "Frances Tiafoe",
+    "career_start": "2014-07-28",
+    "career_end": "2026-11-20",
+    "career_length_days": 4498,
+    "career_length_years": 12.31,
+    "total_matches": 510,
+    "wins": 277,
+    "losses": 233,
+    "win_pct": 54.31,
+    "best_rank": 8.0
+  },
+  {
     "player_id": "B053",
     "player_name": "Arnaud Boetsch",
     "career_start": "1987-02-02",
@@ -7761,19 +7774,6 @@
     "best_rank": 14.0
   },
   {
-    "player_id": "TD51",
-    "player_name": "Frances Tiafoe",
-    "career_start": "2014-07-28",
-    "career_end": "2026-10-11",
-    "career_length_days": 4458,
-    "career_length_years": 12.21,
-    "total_matches": 505,
-    "wins": 276,
-    "losses": 229,
-    "win_pct": 54.65,
-    "best_rank": 8.0
-  },
-  {
     "player_id": "MA49",
     "player_name": "Rui Machado",
     "career_start": "2003-07-11",
@@ -7917,6 +7917,19 @@
     "best_rank": 1.0
   },
   {
+    "player_id": "RE44",
+    "player_name": "Andrey Rublev",
+    "career_start": "2014-09-12",
+    "career_end": "2026-11-03",
+    "career_length_days": 4435,
+    "career_length_years": 12.14,
+    "total_matches": 628,
+    "wins": 400,
+    "losses": 228,
+    "win_pct": 63.69,
+    "best_rank": 5.0
+  },
+  {
     "player_id": "D005",
     "player_name": "Marty Davis",
     "career_start": "1978-08-07",
@@ -7967,19 +7980,6 @@
     "losses": 255,
     "win_pct": 49.3,
     "best_rank": 39.0
-  },
-  {
-    "player_id": "RE44",
-    "player_name": "Andrey Rublev",
-    "career_start": "2014-09-12",
-    "career_end": "2026-10-21",
-    "career_length_days": 4422,
-    "career_length_years": 12.11,
-    "total_matches": 626,
-    "wins": 400,
-    "losses": 226,
-    "win_pct": 63.9,
-    "best_rank": 5.0
   },
   {
     "player_id": "C011",
@@ -9451,6 +9451,19 @@
     "best_rank": 64.0
   },
   {
+    "player_id": "MU94",
+    "player_name": "Jaume Munar",
+    "career_start": "2015-04-20",
+    "career_end": "2026-11-08",
+    "career_length_days": 4220,
+    "career_length_years": 11.55,
+    "total_matches": 305,
+    "wins": 129,
+    "losses": 176,
+    "win_pct": 42.3,
+    "best_rank": 36.0
+  },
+  {
     "player_id": "BI81",
     "player_name": "Alex Bolt",
     "career_start": "2015-03-12",
@@ -9607,19 +9620,6 @@
     "best_rank": 41.0
   },
   {
-    "player_id": "MU94",
-    "player_name": "Jaume Munar",
-    "career_start": "2015-04-20",
-    "career_end": "2026-10-20",
-    "career_length_days": 4201,
-    "career_length_years": 11.5,
-    "total_matches": 304,
-    "wins": 129,
-    "losses": 175,
-    "win_pct": 42.43,
-    "best_rank": 33.0
-  },
-  {
     "player_id": "GC89",
     "player_name": "Egor Gerasimov",
     "career_start": "2013-04-05",
@@ -9631,6 +9631,19 @@
     "losses": 59,
     "win_pct": 51.24,
     "best_rank": 68.0
+  },
+  {
+    "player_id": "HB64",
+    "player_name": "Quentin Halys",
+    "career_start": "2015-05-17",
+    "career_end": "2026-11-10",
+    "career_length_days": 4195,
+    "career_length_years": 11.49,
+    "total_matches": 180,
+    "wins": 73,
+    "losses": 107,
+    "win_pct": 40.56,
+    "best_rank": 45.0
   },
   {
     "player_id": "L083",
@@ -9841,17 +9854,17 @@
     "best_rank": 51.0
   },
   {
-    "player_id": "HB64",
-    "player_name": "Quentin Halys",
-    "career_start": "2015-05-17",
-    "career_end": "2026-10-11",
-    "career_length_days": 4165,
+    "player_id": "FB98",
+    "player_name": "Taylor Fritz",
+    "career_start": "2015-06-21",
+    "career_end": "2026-11-14",
+    "career_length_days": 4164,
     "career_length_years": 11.4,
-    "total_matches": 175,
-    "wins": 71,
-    "losses": 104,
-    "win_pct": 40.57,
-    "best_rank": 46.0
+    "total_matches": 606,
+    "wins": 373,
+    "losses": 233,
+    "win_pct": 61.55,
+    "best_rank": 4.0
   },
   {
     "player_id": "A410",
@@ -9930,19 +9943,6 @@
     "losses": 160,
     "win_pct": 50.92,
     "best_rank": 19.0
-  },
-  {
-    "player_id": "FB98",
-    "player_name": "Taylor Fritz",
-    "career_start": "2015-06-21",
-    "career_end": "2026-10-25",
-    "career_length_days": 4144,
-    "career_length_years": 11.35,
-    "total_matches": 594,
-    "wins": 363,
-    "losses": 231,
-    "win_pct": 61.11,
-    "best_rank": 4.0
   },
   {
     "player_id": "K771",
@@ -10166,6 +10166,19 @@
     "best_rank": 70.0
   },
   {
+    "player_id": "PL56",
+    "player_name": "Tommy Paul",
+    "career_start": "2015-08-31",
+    "career_end": "2026-11-06",
+    "career_length_days": 4085,
+    "career_length_years": 11.18,
+    "total_matches": 411,
+    "wins": 252,
+    "losses": 159,
+    "win_pct": 61.31,
+    "best_rank": 9.0
+  },
+  {
     "player_id": "A027",
     "player_name": "Paul Annacone",
     "career_start": "1982-08-16",
@@ -10255,19 +10268,6 @@
     "losses": 11,
     "win_pct": 64.52,
     "best_rank": 258.0
-  },
-  {
-    "player_id": "PL56",
-    "player_name": "Tommy Paul",
-    "career_start": "2015-08-31",
-    "career_end": "2026-10-24",
-    "career_length_days": 4072,
-    "career_length_years": 11.15,
-    "total_matches": 404,
-    "wins": 247,
-    "losses": 157,
-    "win_pct": 61.14,
-    "best_rank": 9.0
   },
   {
     "player_id": "R695",
@@ -11583,6 +11583,19 @@
     "best_rank": 619.0
   },
   {
+    "player_id": "RH16",
+    "player_name": "Casper Ruud",
+    "career_start": "2016-03-04",
+    "career_end": "2026-11-11",
+    "career_length_days": 3904,
+    "career_length_years": 10.69,
+    "total_matches": 506,
+    "wins": 330,
+    "losses": 176,
+    "win_pct": 65.22,
+    "best_rank": 2.0
+  },
+  {
     "player_id": "S004",
     "player_name": "Houcine Saber",
     "career_start": "1977-08-27",
@@ -11661,6 +11674,19 @@
     "best_rank": 160.0
   },
   {
+    "player_id": "HB71",
+    "player_name": "Hubert Hurkacz",
+    "career_start": "2016-03-04",
+    "career_end": "2026-11-02",
+    "career_length_days": 3895,
+    "career_length_years": 10.66,
+    "total_matches": 428,
+    "wins": 254,
+    "losses": 174,
+    "win_pct": 59.35,
+    "best_rank": 6.0
+  },
+  {
     "player_id": "P057",
     "player_name": "Mel Purcell",
     "career_start": "1978-07-24",
@@ -11724,32 +11750,6 @@
     "losses": 17,
     "win_pct": 32.0,
     "best_rank": 592.0
-  },
-  {
-    "player_id": "RH16",
-    "player_name": "Casper Ruud",
-    "career_start": "2016-03-04",
-    "career_end": "2026-10-16",
-    "career_length_days": 3878,
-    "career_length_years": 10.62,
-    "total_matches": 498,
-    "wins": 325,
-    "losses": 173,
-    "win_pct": 65.26,
-    "best_rank": 2.0
-  },
-  {
-    "player_id": "HB71",
-    "player_name": "Hubert Hurkacz",
-    "career_start": "2016-03-04",
-    "career_end": "2026-10-13",
-    "career_length_days": 3875,
-    "career_length_years": 10.61,
-    "total_matches": 425,
-    "wins": 253,
-    "losses": 172,
-    "win_pct": 59.53,
-    "best_rank": 6.0
   },
   {
     "player_id": "P222",
@@ -12025,6 +12025,32 @@
     "best_rank": 371.0
   },
   {
+    "player_id": "MM58",
+    "player_name": "Daniil Medvedev",
+    "career_start": "2016-05-16",
+    "career_end": "2026-11-21",
+    "career_length_days": 3841,
+    "career_length_years": 10.52,
+    "total_matches": 670,
+    "wins": 473,
+    "losses": 197,
+    "win_pct": 70.6,
+    "best_rank": 1.0
+  },
+  {
+    "player_id": "SU87",
+    "player_name": "Lorenzo Sonego",
+    "career_start": "2016-05-09",
+    "career_end": "2026-11-11",
+    "career_length_days": 3838,
+    "career_length_years": 10.51,
+    "total_matches": 376,
+    "wins": 179,
+    "losses": 197,
+    "win_pct": 47.61,
+    "best_rank": 21.0
+  },
+  {
     "player_id": "G007",
     "player_name": "Rolf Gehring",
     "career_start": "1974-11-11",
@@ -12168,19 +12194,6 @@
     "best_rank": NaN
   },
   {
-    "player_id": "MM58",
-    "player_name": "Daniil Medvedev",
-    "career_start": "2016-05-16",
-    "career_end": "2026-10-25",
-    "career_length_days": 3814,
-    "career_length_years": 10.44,
-    "total_matches": 661,
-    "wins": 468,
-    "losses": 193,
-    "win_pct": 70.8,
-    "best_rank": 1.0
-  },
-  {
     "player_id": "R074",
     "player_name": "Patricio Rodriguez",
     "career_start": "1968-03-04",
@@ -12192,19 +12205,6 @@
     "losses": 61,
     "win_pct": 40.78,
     "best_rank": 169.0
-  },
-  {
-    "player_id": "SU87",
-    "player_name": "Lorenzo Sonego",
-    "career_start": "2016-05-09",
-    "career_end": "2026-10-19",
-    "career_length_days": 3815,
-    "career_length_years": 10.44,
-    "total_matches": 373,
-    "wins": 178,
-    "losses": 195,
-    "win_pct": 47.72,
-    "best_rank": 21.0
   },
   {
     "player_id": "W481",
@@ -12506,6 +12506,19 @@
     "best_rank": 1.0
   },
   {
+    "player_id": "SU55",
+    "player_name": "Denis Shapovalov",
+    "career_start": "2016-07-18",
+    "career_end": "2026-11-02",
+    "career_length_days": 3759,
+    "career_length_years": 10.29,
+    "total_matches": 466,
+    "wins": 254,
+    "losses": 212,
+    "win_pct": 54.51,
+    "best_rank": 10.0
+  },
+  {
     "player_id": "A172",
     "player_name": "Alejandro Aramburu",
     "career_start": "1989-04-07",
@@ -12699,19 +12712,6 @@
     "losses": 117,
     "win_pct": 39.38,
     "best_rank": 48.0
-  },
-  {
-    "player_id": "SU55",
-    "player_name": "Denis Shapovalov",
-    "career_start": "2016-07-18",
-    "career_end": "2026-10-04",
-    "career_length_days": 3730,
-    "career_length_years": 10.21,
-    "total_matches": 463,
-    "wins": 253,
-    "losses": 210,
-    "win_pct": 54.64,
-    "best_rank": 10.0
   },
   {
     "player_id": "T264",

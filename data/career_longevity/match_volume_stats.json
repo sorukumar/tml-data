@@ -1,23 +1,23 @@
 {
   "less_than_50": {
     "label": "Less than 50 matches",
-    "count": 6355,
-    "percentage": 83.15
+    "count": 6354,
+    "percentage": 83.13
   },
   "50_to_200": {
     "label": "50-200 matches",
-    "count": 671,
-    "percentage": 8.78
+    "count": 670,
+    "percentage": 8.77
   },
   "200_to_500": {
     "label": "200-500 matches",
-    "count": 406,
-    "percentage": 5.31
+    "count": 407,
+    "percentage": 5.33
   },
   "500_to_1000": {
     "label": "500-1000 matches",
-    "count": 191,
-    "percentage": 2.5
+    "count": 192,
+    "percentage": 2.51
   },
   "1000_plus": {
     "label": "1000+ matches",
